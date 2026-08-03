@@ -2,7 +2,7 @@ import React from 'react'
 
 const text = () => {
   return (
-    <div className="bg-green-950  text-center py-2.25 px-4"><p className = "font-medium text-white text-sm">Built in Dera Ghazi Khan — set up in person, supported in Urdu</p></div>
+    <div className="bg-green-950  text-center py-2.25 px-4 md-w-full"><p className = "font-light text-white text-sm">Built in Dera Ghazi Khan — set up in person, supported in Urdu</p></div>
   )
 }
 
