@@ -1,59 +1,75 @@
-import React from 'react'
-import Text from '../components/text';
-import Btn from '../shared/components/button';
-import { NavLink } from 'react-router-dom';
-import Toggle from '../shared/components/toogler';
-import AppIcon from '../components/icons';
-import ExpanderBtn from '../components/expanderBtn'; 
-const navbar = () => {
-    return (
-        <div className="flex items-center justify-center bg-[#ffff] border-b-[#d9e2dd] border">
+import React from "react";
+import { NavLink } from "react-router-dom";
+import Btn from "../shared/components/button";
+import Toggle from "../shared/components/toogler";
+import AppIcon from "../components/icons";
 
-            <div className="flex flex-row  gap-2 py-3.25 px-15 w-350 justify-between">
+const Navbar = () => {
+    return (
+        <header className="w-full border-b border-[#d9e2dd] bg-white">
+            <div className="mx-auto flex h-[72px] max-w-[1280px] items-center justify-between px-6 lg:px-8">
+
                 <div className="flex items-center gap-2">
                     <AppIcon />
 
-                    <div className="">
-                        <span className="font-extrabold text-[18px]">
+                    <div className="flex flex-col leading-none">
+                        <span className="text-[18px] font-[800] tracking-[-0.3px] text-[#06231A]">
                             TaleemOS
                         </span>
-                        <p className="font-light font-medium text-[12px] text-[#4f5f57]">
+
+                        <span className="mt-[2px] text-[11px] font-medium text-[#5F6B65]">
                             School Operating System
-                        </p>
+                        </span>
                     </div>
                 </div>
-                <ul className="flex gap-7 items-center md:flex-row">
-                    <li  >
-                        <NavLink
-                            className="link-style">
-                            Features
-                        </NavLink>
-                    </li>
-                    <li>
-                        <NavLink className="link-style">
-                            Profit & Loss
-                        </NavLink>
-                    </li>
-                    <li>
-                        <NavLink className="link-style ">
-                            Pricing
-                        </NavLink>
-                    </li>
-                    <li>
-                        <NavLink className="link-style ">
-                            Contact
-                        </NavLink>
-                    </li>
-                </ul>
 
-                <div className="flex  items-center gap-2.5">
+                
+                <nav>
+                    <ul className="flex items-center gap-[34px]">
+                        <li>
+                            <NavLink
+                                className="link-style"
+                            >
+                                Features
+                            </NavLink>
+                        </li>
+
+                        <li>
+                            <NavLink className="link-style">
+                                Profit & Loss
+                            </NavLink>
+                        </li>
+
+                        <li>
+                            <NavLink className="link-style">
+                                Pricing
+                            </NavLink>
+                        </li>
+
+                        <li>
+                            <NavLink className="link-style">
+                                Contact
+                            </NavLink>
+                        </li>
+                    </ul>
+                </nav>
+
+                
+                <div className="flex items-center gap-4">
                     <Toggle />
-                    <button className="text-[#06231A] px-2.25 py-1 font-bold text-[17px]">Login</button>
-                    <Btn text="Free Demo" className="primary-btn" />
+
+                    <button className="text-[16px] font-semibold text-[#06231A]">
+                        Login
+                    </button>
+
+                    <Btn
+                        text="Free Demo"
+                        className="navbar-btn-style"
+                    />
                 </div>
             </div>
-        </div>
-    )
-}
+        </header>
+    );
+};
 
-export default navbar;
+export default Navbar;

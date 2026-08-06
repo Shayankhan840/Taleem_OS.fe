@@ -9,7 +9,10 @@
 @layer utilities{
 
     .primary-btn {
-        @apply bg-[#046A44] text-[#ffff];
+        @apply bg-[#046A44] text-[#ffff] 
+    }
+    .navbar-btn-style{
+        @apply bg-[#046A44] text-[#ffff] text-[17px] py-[10px] px-[16px];
     }
     .home-btn{
         @apply bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold;
@@ -23,10 +26,12 @@
     }
 
     .link-style {
-        @apply text-[#0B1f17] font-medium text-[18px]
+        @apply text-[16px] font-medium text-[#06231A] hover:text-green-700 transition
     }
 }
-
+*{
+    box-sizing: border-box;
+}
 body {
     font-family: var(--font-Pjk);
 }

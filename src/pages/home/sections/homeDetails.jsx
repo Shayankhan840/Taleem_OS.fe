@@ -3,13 +3,13 @@ import Button from '../../../shared/components/button'
 const homeDetails = () => {
     return (
         <div className="flex flex-col p-10 justify-between gap-6 max-w-175 ">
-            <div>
-                <span className="text-[14px] font-bold bg-[#ffff] text-[#046a44] px-4 py-2 rounded-xl border-[#d9e2dd] border">For private academies with 50–300 students</span>
+            <div className="flexv">
+                <span className="text-[14px] font-medium bg-[#ffff] text-[#046a44] px-[12px] py-[6px] rounded-xl border-[#d9e2dd] border">For private academies with 50–300 students</span>
             </div>
-            <span className="text-[48px]">
-                <h1 className="font-extrabold">Know if your academy is actually making money</h1>
-            </span>
-            <span><p className="text-[#4f5f57] text-xl font-medium" >Fees in, expenses out, students, results and WhatsApp reminders to parents — one system that runs your whole academy and shows your real profit at the end of every month.</p></span>
+            <h1 className="text-[48px] font-extrabold leading-tight">
+                Know if your academy is actually making money
+            </h1>
+            <span><p className="text-[#4f5f57] text-[18px] font-medium" >Fees in, expenses out, students, results and WhatsApp reminders to parents — one system that runs your whole academy and shows your real profit at the end of every month.</p></span>
             <div className="flex flex-row gap-2">
                 <Button text="Book a Free Demo" className="home-btn" />
                 <Button text="Login to portal" className="home-login-btn" />

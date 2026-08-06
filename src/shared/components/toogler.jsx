@@ -1,19 +1,23 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-const Toogler = () => {
+const Toggle = () => {
   const [isEnglish, setIsEnglish] = useState(true);
 
   return (
-    <div className="bg-[#ffff]">
+    <div className="flex items-center rounded-[12px] border border-[#d9e2dd] bg-[#f7f9f8] p-[2px]">
       <button
-        className={`w-10 h-7 text-center ${isEnglish ? 'primary-btn' : 'bg-[#f7f9f8]'} font-bold`}
         onClick={() => setIsEnglish(true)}
+        className={`min-w-[42px] rounded-[10px] px-[12px] py-[6px] text-[14px] font-semibold transition-all duration-200 ${isEnglish ? 'primary-btn' : 'bg-[#f7f9f8]'
+
+          }`}
       >
         EN
       </button>
+
       <button
-        className={`w-10 h-7 text-center ${!isEnglish ? 'primary-btn' : 'bg-[#f7f9f8]'} font-bold`}
         onClick={() => setIsEnglish(false)}
+        className={`min-w-[50px] rounded-[10px] px-[12px] py-[6px] text-[14px] font-semibold transition-all duration-200 ${!isEnglish ? 'primary-btn' : 'bg-[#f7f9f8]'
+          }`}
       >
         اردو
       </button>
@@ -21,4 +25,4 @@ const Toogler = () => {
   );
 };
 
-export default Toogler;
+export default Toggle;

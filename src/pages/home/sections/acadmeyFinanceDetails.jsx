@@ -2,48 +2,100 @@ import React from 'react'
 
 const acadmeyFinance = () => {
     return (
-        <div className=" bg-[#ffff] p-[22px] rounded-2xl border-[#d9e2dd] border">
+        <div className="w-120 max-w-2xl bg-white rounded-2xl border border-[#d9e2dd] p-6">
             <div className="flex flex-col gap-5">
-                <div className="flex justify-between items-center">
-                    <span className="font-bold text-[18px] text-[#60231A]">Acadmey Finance</span>
-                    <span className="text-[#4f5f57] text-sm">july 2026</span>
+
+            
+                <div className="flex items-center justify-between">
+                    <span className="font-bold text-lg md:text-xl text-[#60231A]">
+                        Academy Finance
+                    </span>
+
+                    <span className="text-[#4f5f57] text-sm">
+                        July 2026
+                    </span>
                 </div>
-                <div className="flex flex-col gap-2 bg-[#046A44] px-4 py-5 rounded-2xl">
-                    <span className="text-[#ffffffc7] text-sm">Net profit this month</span>
-                    <span className="text-[#ffff] font-bold text-3xl">Rs 30,34,334</span>
+
+                
+                <div className="flex flex-col gap-2 bg-[#046A44] rounded-2xl p-5">
+                    <span className="text-sm text-white/80">
+                        Net profit this month
+                    </span>
+
+                    <span className="text-2xl md:text-3xl font-bold text-white">
+                        Rs 30,34,334
+                    </span>
                 </div>
-                <div className="flex flex-row justify-between gap-2">
-                    <div className="flex flex-col bg-[#F7F9F8] rounded-2xl pl-5 pr-15 py-3 ">
-                        <span className="text-[#4f5f57] text-sm">Fee collected</span>
-                        <span className="text-[#60231A] text-xl font-bold">Rs 9,34,334</span>
+
+                
+                <div className="flex flex-col md:flex-row gap-3">
+
+                    <div className="flex-1 bg-[#F7F9F8] rounded-2xl p-4">
+                        <span className="text-sm text-[#4f5f57]">
+                            Fee collected
+                        </span>
+
+                        <p className="text-lg md:text-xl font-bold text-[#60231A] mt-1">
+                            Rs 9,34,334
+                        </p>
                     </div>
-                    <div className="flex flex-col  bg-[#F7F9F8] rounded-2xl pl-5 pr-15 py-3">
-                        <span className="text-[#4f5f57] text-sm">Total expenses</span>
-                        <span className="text-[#60231A] text-xl font-bold">Rs 5,34,334</span>
+
+                    <div className="flex-1 bg-[#F7F9F8] rounded-2xl p-4">
+                        <span className="text-sm text-[#4f5f57]">
+                            Total expenses
+                        </span>
+
+                        <p className="text-lg md:text-xl font-bold text-[#60231A] mt-1">
+                            Rs 5,34,334
+                        </p>
+                    </div>
+
+                </div>
+
+                
+                <div className="border-b-2 border-[#d9e2dd] pb-4">
+                    <span className="text-sm text-[#4f5f57]">
+                        Collection vs Expenses - Last 7 Months
+                    </span>
+
+                    <div className="flex items-end gap-2 h-20 mt-3">
+
+                        <div className="flex-1 h-[52%] bg-[#d9e2dd] rounded"></div>
+                        <div className="flex-1 h-[68%] bg-[#d9e2dd] rounded"></div>
+                        <div className="flex-1 h-[44%] bg-[#d9e2dd] rounded"></div>
+                        <div className="flex-1 h-[86%] bg-[#046A44] rounded"></div>
+                        <div className="flex-1 h-[62%] bg-[#d9e2dd] rounded"></div>
+                        <div className="flex-1 h-[76%] bg-[#d9e2dd] rounded"></div>
+                        <div className="flex-1 h-[96%] bg-[#046A44] rounded"></div>
+
                     </div>
                 </div>
-                <div className="flex flex-col border-[#d9e2dd] border-b-2 pb-3 gap-2">
-                    <span className="text-[#4f5f57] text-sm">collective vs expensive-last 7 months</span>
-                    <div class="flex items-end gap-[7px] h-16">
-                        <div class="flex-1 h-[52%] bg-[#d9e2dd] rounded-[3px]"></div>
-                        <div class="flex-1 h-[68%] bg-[#d9e2dd] rounded-[3px]"></div>
-                        <div class="flex-1 h-[44%] bg-[#d9e2dd] rounded-[3px]"></div>
-                        <div class="flex-1 h-[86%] bg-[#046a44] rounded-[3px]"></div>
-                        <div class="flex-1 h-[62%] bg-[#d9e2dd] rounded-[3px]"></div>
-                        <div class="flex-1 h-[76%] bg-[#d9e2dd] rounded-[3px]"></div>
-                        <div class="flex-1 h-[96%] bg-[#046a44] rounded-[3px]"></div>
+
+                
+                <div className="flex flex-col gap-3">
+
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                        <span className="text-sm font-bold text-[#0B1F17]">
+                            Fee reminders sent on WhatsApp
+                        </span>
+
+                        <span className="self-start sm:self-auto bg-[#e3f1e9] text-[#046A44] text-xs md:text-sm font-bold px-3 py-1 rounded-md">
+                            112 Sent
+                        </span>
                     </div>
+
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                        <span className="text-sm font-bold text-[#0B1F17]">
+                            Defaulters past 15 days
+                        </span>
+
+                        <span className="self-start sm:self-auto bg-[#faf0d8] text-[#b8860b] text-xs md:text-sm font-bold px-3 py-1 rounded-md">
+                            9 Pending
+                        </span>
+                    </div>
+
                 </div>
-                <div className="flex flex-col gap-2">
-                    <div className="flex flex-row justify-between">
-                        <span className="text-[#0B1F17] font-bold text-sm">Fee reminders sent on WhatsApp</span>
-                        <span className="flex justify-center items-center bg-[#e3f1e9] text-[#046a44] text-[13px] text-center rounded-sm px-2  font-bold">112 sent</span>
-                    </div>
-                    <div className="flex flex-row justify-between">
-                        <span className="text-[#0B1F17] font-bold text-sm">Defaulters past 15 days</span>
-                        <span className="flex justify-center items-center bg-[#faf0d8] text-[#b8860b] text-[13px] text-center rounded-sm px-2 font-bold">9 pending</span>
-                    </div>
-                </div>
+
             </div>
         </div>
     )
