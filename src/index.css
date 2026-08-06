@@ -1,18 +1,29 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
-
 @import "tailwindcss";
 
-@layer components {
-    :root {
-        --font-Pjk: Plus Jakarta Sans, "sans-serif";
-    }
+
+:root {
+    --font-Pjk: Plus Jakarta Sans, "sans-serif";
+}
+
+@layer utilities{
 
     .primary-btn {
-        @apply bg-[#046A44]  text-[#ffff];
+        @apply bg-[#046A44] text-[#ffff];
+    }
+    .home-btn{
+        @apply bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold;
+    }
+    .home-login-btn{
+        @apply bg-[#ffff] text-black text-[18px] px-5 py-3 font-bold border-[#d9e2dd] border;
+    }
+
+    .secondry-btn {
+        @apply bg-amber-50 text-black;
     }
 
     .link-style {
-        @apply text-[#0B1f17] font-medium text-[17px] 
+        @apply text-[#0B1f17] font-medium text-[18px]
     }
 }
 
