@@ -2,12 +2,12 @@ import React from 'react'
 
 const acadmeyFinance = () => {
     return (
-        <div className="w-120 max-w-2xl bg-white rounded-2xl border border-[#d9e2dd] p-6">
-            <div className="flex flex-col gap-5">
+        <div className="w-110 max-w-1xl bg-white rounded-2xl border border-[#d9e2dd] p-5 mr-12">
+            <div className="flex flex-col gap-3">
 
             
                 <div className="flex items-center justify-between">
-                    <span className="font-bold text-lg md:text-xl text-[#60231A]">
+                    <span className="font-bold  md:text-md text-[#60231A]">
                         Academy Finance
                     </span>
 
@@ -22,7 +22,7 @@ const acadmeyFinance = () => {
                         Net profit this month
                     </span>
 
-                    <span className="text-2xl md:text-3xl font-bold text-white">
+                    <span className="text-2xl md:text-2xl font-bold text-white">
                         Rs 30,34,334
                     </span>
                 </div>
@@ -35,7 +35,7 @@ const acadmeyFinance = () => {
                             Fee collected
                         </span>
 
-                        <p className="text-lg md:text-xl font-bold text-[#60231A] mt-1">
+                        <p className="text-lg md:text-md font-bold text-[#60231A] mt-1">
                             Rs 9,34,334
                         </p>
                     </div>
@@ -45,7 +45,7 @@ const acadmeyFinance = () => {
                             Total expenses
                         </span>
 
-                        <p className="text-lg md:text-xl font-bold text-[#60231A] mt-1">
+                        <p className="text-lg md:text-md font-bold text-[#60231A] mt-1">
                             Rs 5,34,334
                         </p>
                     </div>

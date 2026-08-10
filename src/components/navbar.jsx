@@ -6,8 +6,8 @@ import AppIcon from "../components/icons";
 
 const Navbar = () => {
     return (
-        <header className="w-full border-b border-[#d9e2dd] bg-white">
-            <div className="mx-auto flex h-[72px] max-w-[1280px] items-center justify-between px-6 lg:px-8">
+        <header className="w-full border-b border-[#d9e2dd] bg-white h-[67px]">
+            <div className="mx-auto flex h-[60px] max-w-[1200px] items-center justify-between px-6 lg:px-8">
 
                 <div className="flex items-center gap-2">
                     <AppIcon />

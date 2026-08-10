@@ -2,9 +2,9 @@ import React from 'react'
 import Button from '../../../shared/components/button'
 const homeDetails = () => {
     return (
-        <div className="flex flex-col p-10 justify-between gap-6 max-w-175 ">
-            <div className="flexv">
-                <span className="text-[14px] font-medium bg-[#ffff] text-[#046a44] px-[12px] py-[6px] rounded-xl border-[#d9e2dd] border">For private academies with 50–300 students</span>
+        <div className="flex flex-col p-8 justify-between gap-3 max-w-175 sticky ">
+            <div className="flex">
+                <span className="text-[14px] font-medium bg-[#ffff] text-[#046a44] px-3 py-1 rounded-md border-[#d9e2dd] border">For private academies with 50–300 students</span>
             </div>
             <h1 className="text-[48px] font-extrabold leading-tight">
                 Know if your academy is actually making money
