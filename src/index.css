@@ -6,18 +6,21 @@
     --font-Pjk: Plus Jakarta Sans, "sans-serif";
 }
 
-@layer utilities{
+@layer utilities {
 
     .primary-btn {
-        @apply bg-[#046A44] text-[#ffff] 
+        @apply bg-[#046A44] text-[#ffff]
     }
-    .navbar-btn-style{
+
+    .navbar-btn-style {
         @apply bg-[#046A44] text-[#ffff] text-[17px] py-[10px] px-[16px];
     }
-    .home-btn{
+
+    .home-btn {
         @apply bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold;
     }
-    .home-login-btn{
+
+    .home-login-btn {
         @apply bg-[#ffff] text-black text-[18px] px-5 py-3 font-bold border-[#d9e2dd] border;
     }
 
@@ -28,10 +31,18 @@
     .link-style {
         @apply text-[16px] font-medium text-[#06231A] hover:text-green-700 transition
     }
+
+    .PricingCardPrimiaryBg {
+        @apply bg-[#06231a] text-[]
+    }
+
+    .PricingCardPrimaryText {}
 }
-*{
+
+* {
     box-sizing: border-box;
 }
+
 body {
     font-family: var(--font-Pjk);
 }
