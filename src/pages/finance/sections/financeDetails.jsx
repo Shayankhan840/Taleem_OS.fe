@@ -4,7 +4,7 @@ import React from 'react'
 const para = "Most academy owners find out about a bad month long after it is over. TaleemOS keeps fee collection and every expense in the same place, so profit or loss is a number you can read in 30 seconds — not a guess."
 const financeDetails = () => {
     return (
-        <div className="flex flex-col p-7   justify-between gap-5 max-w-175">
+        <div className="flex flex-col p-7  justify-between gap-5 max-w-175">
             <div className="flex">
                 <span className="text-[12.5px] font-bold text-[#b8860b] ">THE CROWN JEWEL</span>
             </div>
