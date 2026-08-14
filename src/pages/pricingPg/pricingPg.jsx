@@ -4,7 +4,7 @@ import Card from './sections/cards'
 import CardDetails from './pricingUtilities/cardDetails.js'
 const pricingPg = () => {
     return (
-        <div className="bg-[#f7f9f8] max-h-full">
+        <div className="bg-[#f7f9f8] max-h-full border-b border-b-gray-200">
             <div className="flex flex-col justify-center items-center gap-8 py-18">
                 <Heading />
                 <div className="flex flex-row justify-center items-center gap-4">
