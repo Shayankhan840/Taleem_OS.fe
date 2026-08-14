@@ -33,10 +33,9 @@
     }
 
     .PricingCardPrimiaryBg {
-        @apply bg-[#06231a] text-[]
+        @apply bg-[#06231a]
     }
 
-    .PricingCardPrimaryText {}
 }
 
 * {

@@ -1,6 +1,8 @@
+import Plan from './planEnum';
 const card1 = {
-    isPremium: false,
+    isPopular: false,
     heading: "starter",
+    // plan:Plan.FREE,
     price: "Rs 2500",
     student: "Up to 150 students",
     details: {
@@ -9,8 +11,10 @@ const card1 = {
         detail3: "Basic expense tracking"
     }
 }
+
 const card2 = {
-    isPremium: true,
+    isPopular: true,
+    plan:Plan.MIDTIRE,
     heading: "Growth",
     price: "Rs 5000",
     type: "most popular",
@@ -21,8 +25,9 @@ const card2 = {
         detail3: "Financial dashboard & staf"
     }
 }
+
 const card3 = {
-    isPremium: false,
+    isPopular: false,
     heading: "professional",
     price: "Rs 10000",
     student: "Unlimited students",

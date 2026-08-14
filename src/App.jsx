@@ -3,6 +3,7 @@ import Routes from './routes/appRoutes.jsx';
 import Home from './pages/home/home';
 import Finance from './pages/finance/finance';
 import Functionalities from './pages/functionalities/functionalities.jsx'
+import PricingPg from './pages/pricingPg/pricingPg'
 import WhyUsPg from './pages/whyUs/whyUsPg';
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <Finance />
       <Functionalities />
       <WhyUsPg />
+      <PricingPg />
     </>
   )
 }
