@@ -3,7 +3,7 @@ const card1 = {
     isPopular: false,
     heading: "starter",
     // plan:Plan.FREE,
-    price: "Rs 2500",
+    price: "Rs 2,500",
     student: "Up to 150 students",
     details: {
         detail1: "Fees & attendance",
@@ -16,7 +16,7 @@ const card2 = {
     isPopular: true,
     plan:Plan.MIDTIRE,
     heading: "Growth",
-    price: "Rs 5000",
+    price: "Rs 5,000",
     type: "most popular",
     student: "Up to 400 students",
     details: {
@@ -29,7 +29,7 @@ const card2 = {
 const card3 = {
     isPopular: false,
     heading: "professional",
-    price: "Rs 10000",
+    price: "Rs 10,000",
     student: "Unlimited students",
     details: {
         detail1: "Everything in Growth",
@@ -37,6 +37,6 @@ const card3 = {
         detail3: "Govt. compliance reports"
     }
 }
-
+    
 const cardDetails = [card1, card2, card3];
 export default cardDetails;

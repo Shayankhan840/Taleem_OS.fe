@@ -35,7 +35,9 @@
     .PricingCardPrimiaryBg {
         @apply bg-[#06231a]
     }
-
+    .pricingCardButton{
+        @apply border border-gray-100 font-bold text-[14.5px] p-3
+    }
 }
 
 * {
