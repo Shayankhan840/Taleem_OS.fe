@@ -35,8 +35,28 @@
     .PricingCardPrimiaryBg {
         @apply bg-[#06231a]
     }
-    .pricingCardButton{
+
+    .pricingCardButton {
         @apply border border-gray-100 font-bold text-[14.5px] p-3
+    }
+
+    .contactPg-btn {
+        @apply px-[14px] py-[13px] bg-[#ffff] text-[#023b25] text-[15px] font-bold
+    }
+    .contact-btn{
+         @apply px-[15px] py-[13px] text-[#ffff] text-[15px] font-bold   border border-[#ffffff59]
+    }
+    .navbar-icon-style{
+        @apply bg-[#046A44] text-amber-50 rounded-[8px] p-2  
+    }
+    .footer-icon-style{
+        @apply bg-[#ffffff1f] text-[#ffffff] p-1 rounded-[8px] font-light
+    }
+    .footer-li-style{
+        @apply text-[13.5px] text-[#ffffffc7]
+    }
+    .footer-ul-style{
+        @apply flex flex-col gap-[11px] p-5
     }
 }
 

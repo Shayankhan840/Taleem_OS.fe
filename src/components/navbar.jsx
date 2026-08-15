@@ -2,7 +2,7 @@ import React from "react";
 import { NavLink } from "react-router-dom";
 import Btn from "../shared/components/button";
 import Toggle from "../shared/components/toogler";
-import AppIcon from "../components/icons";
+import AppIcon from "../../src/shared/components/AppIcon";
 
 const Navbar = () => {
     return (
@@ -10,7 +10,7 @@ const Navbar = () => {
             <div className="mx-auto flex h-[60px] max-w-[1200px] items-center justify-between px-6 lg:px-8">
 
                 <div className="flex items-center gap-2">
-                    <AppIcon />
+                    <AppIcon  className="navbar-icon-style"/>
 
                     <div className="flex flex-col leading-none">
                         <span className="text-[18px] font-[800] tracking-[-0.3px] text-[#06231A]">

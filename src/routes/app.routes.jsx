@@ -5,7 +5,8 @@ import {
 } from "react-router-dom";
 // components import 
 import Navbar from '../components/navbar.jsx'
-import Text from '../components/text';
+import Text from '../components/text.jsx';
+import MainPage from '../../public-Page/main-page';
 const HomeLayout = () => {
     return (
         <>
@@ -17,8 +18,13 @@ const HomeLayout = () => {
 }
 const router = createBrowserRouter([
     {
-        path: '/',
-        element: <HomeLayout />
+        element: <HomeLayout />,
+        children: [
+            {
+                path: '/',
+                element: <MainPage />
+            }
+        ]
     }
 ])
 

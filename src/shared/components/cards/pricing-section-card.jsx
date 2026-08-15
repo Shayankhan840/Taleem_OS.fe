@@ -1,6 +1,7 @@
 import React from 'react'
-import Button from '../../../shared/components/button'
-import cardDetails from '../pricingUtilities/cardDetails.js';
+import Button from '../../components/button'
+
+
 const cards = ({ type, heading, price, students, detail1, detail2, detail3, className, isPopular }) => {
     return (
         <div className="flex flex-col">

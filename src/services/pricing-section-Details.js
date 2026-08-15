@@ -1,8 +1,8 @@
-import Plan from './planEnum';
+import Plan from '../enum/planEnum';
 const card1 = {
     isPopular: false,
     heading: "starter",
-    // plan:Plan.FREE,
+    plan:Plan.FREE,
     price: "Rs 2,500",
     student: "Up to 150 students",
     details: {
