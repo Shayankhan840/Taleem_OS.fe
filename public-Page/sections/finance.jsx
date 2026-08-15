@@ -18,7 +18,7 @@ const finance = () => {
     return (
         <div className="bg-white flex min-h-[574px] justify-center items-center border-b border-b-gray-400">
 
-            <div className="flex flex-row  justify-center items-center gap-15 w-[1136px]">
+            <div className="flex flex-row  justify-center items-center gap-15 w-[1136px] max-md:flex-col max-md:w-full max-md:p-2">
                 <div className="flex flex-col p-7  justify-between gap-5 max-w-175">
                     <div className="flex">
                         <span className="text-[12.5px] font-bold text-[#b8860b] ">THE CROWN JEWEL</span>
@@ -48,7 +48,7 @@ const finance = () => {
                         </div>
                     </div>
                 </div>
-                <div className="flex justify-center items-center min-w-[500px] h-[375px] bg-[#efe9e1] border border-dotted rounded-xl p-[12px] cursor-pointer" onClick={handleDivClick}>
+                <div className="flex justify-center items-center w-[500px] min-h-[375px] bg-[#efe9e1] border border-dotted rounded-xl p-[12px] cursor-pointer max-md:w-[380px] max-md:p-2 " onClick={handleDivClick}>
 
                     {image ? <img src={image} alt="img" className="min-w-[500px] h-[375px] object-cover" /> : <div className="flex flex-col items-center gap-1" >
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5 "></circle><path d="m21 15-5-5L5 21"></path></svg>

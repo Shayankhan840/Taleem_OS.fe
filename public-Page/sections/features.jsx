@@ -2,19 +2,19 @@ import React from 'react'
 
 // import Heading from './sections/heading.js'
 import cardDetails from '../../src/services/featrure-page-detais'
-const Functionalities = () => {
+const features = () => {
 
 
     return (
-        <div className="bg-[#f7f9f8] py-[88px] border-b border-b-gray-200">
+        <div className="bg-[#f7f9f8] py-[88px] border-b border-b-gray-200 ">
             <div className="flex flex-col justify-center items-center gap-8">
-                <div className="flex flex-col justify-center items-center gap-3">
+                <div className="flex flex-col justify-center items-center gap-3 max-md:p-2">
                     <span>
-                        <h2 className="font-extrabold text-[35px]">
+                        <h2 className="font-extrabold text-[35px] max-md:text-[18px]">
                             Everything your academy runs on
                         </h2>
                     </span>
-                    <span className="w-[620px]">
+                    <span className="w-[620px] max-md:w-fit">
                         <p className="text-[#4f5f57] text-center">
                             Built around how academies in DG Khan actually work — paper registers, partial payments, and parents on WhatsApp.
                         </p>
@@ -31,7 +31,7 @@ const Functionalities = () => {
         </div>
     )
 }
-export default Functionalities
+export default features
 
 
 

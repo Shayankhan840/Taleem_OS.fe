@@ -24,7 +24,7 @@ const Navbar = () => {
                 </div>
 
                 
-                <nav>
+                <nav className="max-md:hidden">
                     <ul className="flex items-center gap-[34px]">
                         <li>
                             <NavLink
@@ -58,7 +58,7 @@ const Navbar = () => {
                 <div className="flex items-center gap-4">
                     <Toggle />
 
-                    <button className="text-[16px] font-semibold text-[#06231A]">
+                    <button className="text-[16px] font-semibold text-[#06231A] max-md:hidden">
                         Login
                     </button>
 

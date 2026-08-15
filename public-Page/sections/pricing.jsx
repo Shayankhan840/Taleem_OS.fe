@@ -5,7 +5,7 @@ const pricing = () => {
     return (
         <div className="bg-[#f7f9f8] max-h-full border-b border-b-gray-200">
             <div className="flex flex-col justify-center items-center gap-8 py-18">
-                <div className="flex flex-col justify-center items-center gap-3">
+                <div className="flex flex-col justify-center items-center gap-3 max-md:w-full max-md:text-center">
                     <span>
                         <h2 className="font-extrabold text-[35px]">
                             Simple monthly pricing, in rupees
@@ -17,7 +17,7 @@ const pricing = () => {
                         </p>
                     </span>
                 </div>
-                <div className="flex flex-row justify-center items-center gap-4">
+                <div className="flex flex-row justify-center items-center gap-4 max-md:flex-col">
                     {
                         CardDetails.map((card, index) =>
                             <PricingCardLayout key={index} type="Most popular" isPopular={card.isPopular} price={card.price} students={card.student} heading={card.heading} detail1={card.details.detail1} detail2={card.details.detail2} detail3={card.details.detail3} />

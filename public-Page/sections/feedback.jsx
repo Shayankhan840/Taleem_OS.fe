@@ -6,19 +6,19 @@ const feedback = () => {
     return (
         <div className="bg-[#ffff] max-h-full border border-gray-100">
             <div className="flex flex-col justify-center items-center gap-8 py-18">
-                <div className="flex flex-col justify-center items-center gap-3">
+                <div className="flex flex-col justify-center items-center gap-3 max-md:w-full max-md:text-center">
                     <span>
                         <h2 className="font-extrabold text-[35px]">
                             What academy owners tell us
                         </h2>
                     </span>
-                    <span className="w-[620px]">
+                    <span className="w-[620px] max-md:w-[310px]">
                         <p className="text-[#4f5f57] text-center">
                             Owners in DG Khan district who moved off paper registers.
                         </p>
                     </span>
                 </div>
-                <div className="flex flex-row justify-center items-center gap-4">
+                <div className="flex flex-row justify-center items-center gap-4 max-md:flex-col max-md:w-fit">
                     {
                         CardDetails.map((card, index) =>
                             <Card key={index} para={card.para} name={card.name} avatar={card.avatar} adress={card.adress} />

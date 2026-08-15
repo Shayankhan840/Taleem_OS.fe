@@ -19,6 +19,8 @@ function mainPage() {
             <ContactUs />
             <Footer />
         </>
+
+
     )
 }
 
