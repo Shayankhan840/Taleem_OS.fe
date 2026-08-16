@@ -17,7 +17,7 @@ const Home = () => {
 
         
           <div>
-            <span className="inline-block text-xs sm:text-sm font-medium bg-white text-[#046a44] px-3 py-2 rounded-md border border-[#d9e2dd]">
+            <span className=" text-xs sm:text-sm font-medium bg-white text-[#046a44] px-3 py-1 rounded-md border border-[#d9e2dd]">
               For private academies with 50–300 students
             </span>
           </div>
@@ -120,8 +120,9 @@ const Home = () => {
         </div>
 
         {/* Dashboard Card Starts Here */}
-        <div className="w-full max-w-[420px] bg-white rounded-2xl border border-[#d9e2dd] p-4 sm:p-5">
-          <div className="flex flex-col gap-4">
+        <div
+         className="w-full max-w-[450px] bg-white rounded-2xl border border-[#d9e2dd] p-3 sm:p-5">
+          <div className="flex flex-col gap-2">
 
             {/* Header */}
             <div className="flex items-center justify-between">
@@ -148,7 +149,7 @@ const Home = () => {
             {/* Fee & Expense Cards */}
             <div className="flex flex-col sm:flex-row gap-3">
 
-              <div className="flex-1 bg-[#F7F9F8] rounded-2xl p-4 border border-[#d9e2dd]">
+              <div className="flex-1 bg-[#F7F9F8] rounded-2xl p-3 border border-[#d9e2dd]">
                 <span className="text-sm text-[#4f5f57]">
                   Fee collected
                 </span>
@@ -158,7 +159,7 @@ const Home = () => {
                 </p>
               </div>
 
-              <div className="flex-1 bg-[#F7F9F8] rounded-2xl p-4 border border-[#d9e2dd]">
+              <div className="flex-1 bg-[#F7F9F8] rounded-2xl p-3 border border-[#d9e2dd]">
                 <span className="text-sm text-[#4f5f57]">
                   Total expenses
                 </span>
@@ -200,7 +201,7 @@ const Home = () => {
                   Fee reminders sent on WhatsApp
                 </span>
 
-                <span className="self-start sm:self-auto bg-[#e3f1e9] text-[#046A44] text-xs font-bold px-3 py-2 rounded-md">
+                <span className="self-start sm:self-auto bg-[#e3f1e9] text-[#046A44] text-xs font-bold px-3 py-1 rounded-md">
                   112 Sent
                 </span>
 
@@ -212,7 +213,7 @@ const Home = () => {
                   Defaulters past 15 days
                 </span>
 
-                <span className="self-start sm:self-auto bg-[#faf0d8] text-[#b8860b] text-xs font-bold px-3 py-2 rounded-md">
+                <span className="self-start sm:self-auto bg-[#faf0d8] text-[#b8860b] text-xs font-bold px-3 py-1 rounded-md">
                   9 Pending
                 </span>
 

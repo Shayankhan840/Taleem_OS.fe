@@ -30,7 +30,7 @@
 
     .link-style {
           
-        @apply text-[16px] font-medium text-[#06231A] hover:text-green-700 transition
+        @apply text-[15px] font-medium text-[#06231A] hover:text-green-700 transition
     }
 
     .PricingCardPrimiaryBg {

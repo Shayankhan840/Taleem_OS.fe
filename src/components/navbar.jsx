@@ -8,25 +8,24 @@ const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
-        <header className="w-full border-b border-[#d9e2dd] bg-white relative z-50">
+        <header className="w-full border-b border-[#d9e2dd] bg-white">
             <div className="mx-auto flex h-[67px] max-w-[1200px] items-center justify-between px-4 sm:px-6 lg:px-8">
 
                 {/* Logo */}
-                <div className="flex items-center gap-2">
+                <div className="flex items-center justify-center gap-1">
                     <AppIcon className="navbar-icon-style" />
 
                     <div className="flex flex-col leading-none">
                         <span className="text-base md:text-[18px] font-[800] tracking-[-0.3px] text-[#06231A]">
                             TaleemOS
                         </span>
-
-                        <span className="mt-[2px] text-[10px] md:text-[11px] font-medium text-[#5F6B65]">
+                        <p className=" text-[10px] md:text-[11px] font-medium text-[#5F6B65]">
                             School Operating System
-                        </span>
+                        </p>
                     </div>
                 </div>
 
-                
+
                 <nav className="hidden md:block">
                     <ul className="flex items-center gap-8">
                         <li>
@@ -72,7 +71,7 @@ const Navbar = () => {
                         />
                     </div>
 
-                    {/* Mobile Hamburger */}
+
                     <button
                         className="md:hidden flex items-center justify-center w-10 h-10 rounded-md border border-[#D9E2DD]"
                         onClick={() => setIsOpen(!isOpen)}
@@ -113,13 +112,12 @@ const Navbar = () => {
                 </div>
             </div>
 
-           
+
             <div
-                className={`md:hidden overflow-hidden transition-all duration-300 ${
-                    isOpen
-                        ? "max-h-[500px] opacity-100"
+                className={`md:hidden overflow-hidden transition-all duration-300 ${isOpen
+                        ? "max-h-[500px] opacity-`100"
                         : "max-h-0 opacity-0"
-                }`}
+                    }`}
             >
                 <div className="border-t border-[#d9e2dd] bg-white px-4 py-5 shadow-md">
 
@@ -181,4 +179,4 @@ const Navbar = () => {
     );
 };
 
-export default Navbar;1
+export default Navbar; 1
