@@ -6,7 +6,7 @@ import {
 // components import 
 import Navbar from '../components/navbar.jsx'
 import Text from '../components/text.jsx';
-import MainPage from '../../public-Page/main-page';
+import MainPage from '../public-Page/main-page';
 const HomeLayout = () => {
     return (
         <>

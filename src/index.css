@@ -62,6 +62,9 @@
     .home-graph-style{
         @apply flex-1 h-[52%] bg-[#d9e2dd] rounded
     }
+    .mobile-dashboard-btn{
+       @apply w-full  bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold 
+    }
 }
 
 * {
@@ -70,4 +73,7 @@
 
 body {
     font-family: var(--font-Pjk);
+}
+body {
+    overflow-x: hidden;
 }
