@@ -35,3 +35,19 @@ src/
 │
 ├── App.jsx
 └── main.jsx
+
+
+
+
+
+function syntax
+ export async function functionName(parameters) {
+
+    const response = await fetch(URL, {
+        method: "",
+        headers: {},
+        body: JSON.stringify(data),
+    });
+
+    return await response.json();
+}

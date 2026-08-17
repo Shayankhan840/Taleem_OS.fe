@@ -19,9 +19,9 @@ const Navbar = () => {
                         <span className="text-base md:text-[18px] font-[800] tracking-[-0.3px] text-[#06231A]">
                             TaleemOS
                         </span>
-                        <p className=" text-[10px] md:text-[11px] font-medium text-[#5F6B65]">
+                        <span className=" text-[10px] md:text-[11px] font-medium text-[#5F6B65]">
                             School Operating System
-                        </p>
+                        </span>
                     </div>
                 </div>
 
