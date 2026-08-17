@@ -88,7 +88,7 @@ const Finance = () => {
                 {/* Right Image Upload */}
                 <div
                     onClick={handleDivClick}
-                    className="w-full max-w-[500px] min-h-[300px] sm:min-h-[375px] bg-[#efe9e1] border border-dashed rounded-xl p-3 cursor-pointer flex justify-center items-center"
+                    className="w-full max-w-[500px] min-h-[300px] sm:min-h-[350px] bg-[#efe9e1] border border-dashed rounded-xl p-1  cursor-pointer flex justify-center items-center"
                 >
 
                     {image ? (

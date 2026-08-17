@@ -7,13 +7,13 @@ const Home = () => {
 
   return (
     <div
-      className="w-full min-h-screen bg-white border-b border-gray-200 flex justify-center items-center px-4 sm:px-6 lg:px-8 py-10"
+      className="w-full min-h-screen bg-white border-b border-gray-200 flex justify-center items-center px-4 sm:px-6 lg:px-8 py-18"
       style={{ background: cubicBg }}
     >
-      <div className="flex flex-col lg:flex-row justify-center items-center gap-8 lg:gap-20 w-full max-w-[1200px]">
+      <div className="flex flex-col lg:flex-row justify-center items-center gap-6 lg:gap-25 w-full max-w-[1200px]">
 
         
-        <div className="flex flex-col justify-between gap-5 w-full max-w-[620px]">
+        <div className="flex flex-col justify-between gap-3  w-full max-w-[600px]">
 
         
           <div>
@@ -23,12 +23,12 @@ const Home = () => {
           </div>
 
           {/* Heading */}
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight text-[#0B1F17]">
+          <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-extrabold leading-tight text-[#0B1F17]">
             Know if your academy is actually making money
           </h1>
 
           {/* Paragraph */}
-          <p className="text-base sm:text-lg text-[#4f5f57] font-medium leading-8">
+          <p className="text-base sm:text-lg text-[#4f5f57] font-medium leading-7">
             Fees in, expenses out, students, results and WhatsApp reminders
             to parents — one system that runs your whole academy and shows
             your real profit at the end of every month.

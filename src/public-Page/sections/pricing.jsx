@@ -1,5 +1,5 @@
 import React from "react";
-import PricingCardLayout from "../../shared/components/cards/pricing-section-card";
+import PricingCardLayout from "../../components/cards/pricing-section-card.jsx";
 import CardDetails from "../../services/pricing-section-Details.js";
 
 const Pricing = () => {

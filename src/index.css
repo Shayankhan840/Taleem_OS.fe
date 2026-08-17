@@ -13,15 +13,15 @@
     }
 
     .navbar-btn-style {
-        @apply bg-[#046A44] text-[#ffff] text-[17px] py-[10px] px-[16px] max-md:hidden;
+        @apply bg-[#046A44] cursor-pointer text-[#ffff] text-[17px] py-[10px] px-[16px] max-md:hidden;
     }
 
     .home-btn {
-        @apply bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold ;
+        @apply bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold cursor-pointer ;
     }
 
     .home-login-btn {
-        @apply bg-[#ffff] text-black text-[18px] px-5 py-3 font-bold border-[#d9e2dd] border max-md:py-1 max-md:text-sm;
+        @apply bg-[#ffff] text-black text-[18px] px-5 py-3 font-bold cursor-pointer border-[#d9e2dd] border max-md:py-1 max-md:text-sm;
     }
 
     .secondry-btn {
@@ -30,7 +30,7 @@
 
     .link-style {
           
-        @apply text-[15px] font-medium text-[#06231A] hover:text-green-700 transition
+        @apply text-[15px] cursor-pointer font-medium text-[#06231A] hover:text-green-700 transition
     }
 
     .PricingCardPrimiaryBg {
@@ -38,14 +38,14 @@
     }
 
     .pricingCardButton {
-        @apply border border-gray-100 font-bold text-[14.5px] p-3
+        @apply border border-gray-100 font-bold text-[14.5px] p-3 cursor-pointer
     }
 
     .contact-Book-btn {
-        @apply px-[14px] py-[13px] bg-[#ffff] text-[#023b25] text-[15px] font-bold max-md:py-[7px] max-md:text-sm
+        @apply px-[14px] cursor-pointer py-[13px] bg-[#ffff] text-[#023b25] text-[15px] font-bold max-md:py-[7px] max-md:text-sm
     }
     .contact-btn{
-         @apply px-[16px] py-[13px] text-[#ffff] text-[15px] font-bold   border border-[#ffffff59] max-md:py-[7px] max-md:text-sm
+         @apply px-[16px] py-[13px] cursor-pointer text-[#ffff] text-[15px] font-bold   border border-[#ffffff59] max-md:py-[7px] max-md:text-sm
     }
     .navbar-icon-style{
         @apply bg-[#046A44] text-amber-50 rounded-[8px] p-2  
@@ -63,7 +63,7 @@
         @apply flex-1 h-[52%] bg-[#d9e2dd] rounded
     }
     .mobile-dashboard-btn{
-       @apply w-full  bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold 
+       @apply w-full cursor-pointer  bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold 
     }
 }
 
