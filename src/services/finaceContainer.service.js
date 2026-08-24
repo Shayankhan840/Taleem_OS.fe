@@ -1,0 +1,19 @@
+import env from '../env/url';
+
+export default async function getFinanceConatinersDetails() {
+    try {
+        const response = await fetch(`${env.Base_URL}finance`, {
+            method: "GET",  
+            headers: {
+                "Content-Type": "application/json"
+            }
+        });
+        if (!response.ok) {
+            throw new Error(`HTTP error! Status: ${response.status}`);
+        }
+        return await response.json();
+    } catch (error) {
+        console.error("Failed to fetch fincance container details:", error);
+        return null;
+    }
+}

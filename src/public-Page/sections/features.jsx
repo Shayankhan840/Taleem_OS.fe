@@ -1,5 +1,5 @@
 import React from "react";
-import cardDetails from "../../services/featrure-page-detais";
+import cardDetails from "../sections-details/detailsOfFeature";
 
 const Features = () => {
     return (

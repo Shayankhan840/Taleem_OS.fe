@@ -13,7 +13,7 @@
     }
 
     .navbar-btn-style {
-        @apply bg-[#046A44] cursor-pointer text-[#ffff] text-[17px] py-[10px] px-[16px] max-md:hidden;
+        @apply bg-[#046A44] w-[120.84px] h-[44.28px] text-center cursor-pointer text-[#ffff] text-[17px] py-[10px] px-[16px] max-md:hidden;
     }
 
     .home-btn {
@@ -63,7 +63,7 @@
         @apply flex-1 h-[52%] bg-[#d9e2dd] rounded
     }
     .mobile-dashboard-btn{
-       @apply w-full cursor-pointer  bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold 
+       @apply w-full  cursor-pointer  bg-[#046A44] text-[#ffff] text-[18px] px-5 py-4 font-bold 
     }
 }
 

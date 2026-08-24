@@ -1,5 +1,5 @@
 import React from "react";
-import CardDetails from "../../services/whyUS-section-details.js";
+import CardDetails from "../sections-details/whyUS-section-details.js";
 
 const WhyUsPg = () => {
     return (

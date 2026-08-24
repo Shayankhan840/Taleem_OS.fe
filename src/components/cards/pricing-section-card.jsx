@@ -15,7 +15,7 @@ const Cards = ({
         <div className="w-full">
 
             <div
-                className={`flex flex-col justify-between h-full w-full rounded-2xl border border-[#d9e2dd] px-6 py-8 gap-4 ${isPopular ? "bg-[#06231a]" : "bg-white"
+                className={`flex flex-col justify-between h-full w-full rounded-2xl border border-[#d9e2dd] px-6 py-8 gap-4 ${isPopular == 'medium' ? "bg-[#06231a]" : "bg-white"
                     }`}
             >
 
@@ -23,13 +23,13 @@ const Cards = ({
                 <div className="flex justify-between items-start gap-2">
 
                     <span
-                        className={`text-lg font-bold ${isPopular ? "text-white" : "text-[#06231a]"
+                        className={`text-lg font-bold ${isPopular == 'medium' ? "text-white" : "text-[#06231a]"
                             }`}
                     >
                         {heading}
                     </span>
 
-                    {isPopular && (
+                    {isPopular == 'medium' && (
                         <span className="bg-[#b8860b] text-white text-xs px-2 py-1 rounded-md whitespace-nowrap">
                             {type}
                         </span>
@@ -41,7 +41,7 @@ const Cards = ({
                 <div className="flex items-end gap-2">
 
                     <span
-                        className={`text-4xl font-bold ${isPopular ? "text-white" : "text-[#06231a]"
+                        className={`text-4xl font-bold ${isPopular == 'medium' ? "text-white" : "text-[#06231a]"
                             }`}
                     >
                         {price}
@@ -55,7 +55,7 @@ const Cards = ({
 
                 {/* Students */}
                 <p
-                    className={`text-sm ${isPopular ? "text-[#ffffffd9]" : "text-[#0b1f17]"
+                    className={`text-sm ${isPopular == 'medium' ? "text-[#ffffffd9]" : "text-[#0b1f17]"
                         }`}
                 >
                     {students}
@@ -63,7 +63,7 @@ const Cards = ({
 
                 {/* Features */}
                 <div
-                    className={`flex flex-col gap-3 text-sm leading-6 ${isPopular ? "text-[#ffffffd9]" : "text-[#0b1f17]"
+                    className={`flex flex-col gap-3 text-sm leading-6 ${isPopular == 'medium' ? "text-[#ffffffd9]" : "text-[#0b1f17]"
                         }`}
                 >
                     <p>{detail1}</p>
@@ -74,7 +74,7 @@ const Cards = ({
                 {/* Button */}
                 <Button
                     text="Book a Demo"
-                    className={`pricingCardButton w-full ${isPopular ? "bg-amber-50" : ""
+                    className={`pricingCardButton w-full ${isPopular == 'medium' ? "bg-amber-50" : ""
                         }`}
                 />
 

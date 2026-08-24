@@ -15,19 +15,19 @@ const Navbar = () => {
                 <div className="flex items-center justify-center gap-1">
                     <AppIcon className="navbar-icon-style" />
 
+
                     <div className="flex flex-col leading-none">
-                        <span className="text-base md:text-[18px] font-[800] tracking-[-0.3px] text-[#06231A]">
+                        <span className="flex flex-col gap-0.5 md:text-[18px] font-[800] tracking-[-0.3px] text-[#06231A]">
                             TaleemOS
-                        </span>
-                        <span className=" text-[10px] md:text-[11px] font-medium text-[#5F6B65]">
-                            School Operating System
+                            <p className="text-[10px] md:text-[11px] font-medium text-[#5F6B65]"> School Operating System</p>
                         </span>
                     </div>
                 </div>
 
 
+
                 <nav className="hidden md:block">
-                    <ul className="flex items-center gap-8">
+                    <ul className="flex items-center justify-center gap-2 lg:gap-8">
                         <li>
                             <NavLink className="link-style">
                                 Features
@@ -55,7 +55,7 @@ const Navbar = () => {
                 </nav>
 
                 {/* Right Side */}
-                <div className="flex items-center gap-3">
+                <div className="flex items-center justify-center gap-3 md-max:">
 
                     <Toggle />
 
@@ -115,8 +115,8 @@ const Navbar = () => {
 
             <div
                 className={`md:hidden overflow-hidden transition-all duration-300 ${isOpen
-                        ? "max-h-[500px] opacity-`100"
-                        : "max-h-0 opacity-0"
+                    ? "max-h-[500px] opacity-`100"
+                    : "max-h-0 opacity-0"
                     }`}
             >
                 <div className="border-t border-[#d9e2dd] bg-white px-4 py-5 shadow-md">
@@ -179,4 +179,4 @@ const Navbar = () => {
     );
 };
 
-export default Navbar; 1
+export default Navbar;  

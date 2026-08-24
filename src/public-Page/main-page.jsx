@@ -10,7 +10,7 @@ import Footer from "../components/footer";
 
 const MainPage = () => {
     return (
-        <main className="w-full overflow-x-hidden">
+        <main className="w-full overflow-x-hidden ">
             <Home />
             <Finance />
             <Features />

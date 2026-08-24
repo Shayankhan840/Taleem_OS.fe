@@ -1,21 +1,45 @@
 import React from "react";
 import Button from "../../shared/components/button";
-
+import FincanceDetailsloader from '../../components/financeDetailsLoader'
+import { useState, useEffect } from 'react';
+import getfinanceContainerDetails from '../../services/finaceContainer.service.js'
 const Home = () => {
+  const [isLoading, setisLoading] = useState(true);
+  const [Card, setCard] = useState(null);
+  useEffect(() => {
+    async function fetchData() {
+      try {
+        const data = await getfinanceContainerDetails();
+        if (data) {
+          setCard(data);
+        } else {
+          setError("Could not load pricing information.");
+        }
+      } catch (err) {
+        setError("An error occurred while fetching pricing.");
+      } finally {
+        setisLoading(false);
+      }
+    }
+
+    fetchData();
+  }, []);
+
+
   const cubicBg =
     "repeating-linear-gradient(45deg, rgba(4, 106, 68, 0.05) 0px, rgba(4, 106, 68, 0.05) 1px, transparent 1px, transparent 22px), repeating-linear-gradient(-45deg, rgba(4, 106, 68, 0.05) 0px, rgba(4, 106, 68, 0.05) 1px, transparent 1px, transparent 22px) rgb(247, 249, 248)";
 
   return (
     <div
-      className="w-full min-h-screen bg-white border-b border-gray-200 flex justify-center items-center px-4 sm:px-6 lg:px-8 py-18"
+      className="w-fit  h-fit bg-white border-b border-gray-200 flex justify-center items-center px-4 sm:w-full sm:px-6 sm:min-h-screen lg:px-8 py-18"
       style={{ background: cubicBg }}
     >
       <div className="flex flex-col lg:flex-row justify-center items-center gap-6 lg:gap-25 w-full max-w-[1200px]">
 
-        
+
         <div className="flex flex-col justify-between gap-3  w-full max-w-[600px]">
 
-        
+
           <div>
             <span className=" text-xs sm:text-sm font-medium bg-white text-[#046a44] px-3 py-1 rounded-md border border-[#d9e2dd]">
               For private academies with 50–300 students
@@ -120,8 +144,8 @@ const Home = () => {
         </div>
 
         {/* Dashboard Card Starts Here */}
-        <div
-         className="w-full max-w-[450px] bg-white rounded-2xl border border-[#d9e2dd] p-3 sm:p-5">
+        {isLoading ? (<FincanceDetailsloader />) : (<div
+          className="w-full max-w-[450px] bg-white rounded-2xl border border-[#d9e2dd] p-3 sm:p-5">
           <div className="flex flex-col gap-2">
 
             {/* Header */}
@@ -142,7 +166,7 @@ const Home = () => {
               </span>
 
               <span className="text-2xl font-bold text-white">
-                Rs 30,34,334
+                {Card.monthProfit}
               </span>
             </div>
 
@@ -155,7 +179,7 @@ const Home = () => {
                 </span>
 
                 <p className="text-lg font-bold text-[#06231A] mt-1">
-                  Rs 9,34,334
+                  {Card.feeCollected}
                 </p>
               </div>
 
@@ -165,7 +189,7 @@ const Home = () => {
                 </span>
 
                 <p className="text-lg font-bold text-[#06231A] mt-1">
-                  Rs 5,34,334
+                  {Card.totalExpense}
                 </p>
               </div>
 
@@ -223,7 +247,7 @@ const Home = () => {
 
           </div>
         </div>
-
+        )}
       </div>
     </div>
   );

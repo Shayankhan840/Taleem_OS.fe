@@ -1,5 +1,5 @@
 import React from "react";
-import CardDetails from "../../services/detailsOfFeedbackPg.js";
+import CardDetails from "../sections-details/detailsOfFeedback.js";
 
 const Feedback = () => {
     return (
