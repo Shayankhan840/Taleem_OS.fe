@@ -47,7 +47,10 @@ const Navbar = () => {
                         </li>
 
                         <li>
-                            <NavLink className="link-style">
+                            <NavLink
+                            to="/contact" 
+                            
+                            className="link-style">
                                 Contact
                             </NavLink>
                         </li>

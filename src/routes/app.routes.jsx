@@ -7,6 +7,7 @@ import {
 import Navbar from '../components/navbar.jsx'
 import Text from '../components/text.jsx';
 import MainPage from '../public-Page/main-page';
+import ContactUsPg from '../pages/contactUS'; 
 const HomeLayout = () => {
     return (
         <>
@@ -23,6 +24,10 @@ const router = createBrowserRouter([
             {
                 path: '/',
                 element: <MainPage />
+            },
+            {
+             path:"/contact",
+             element:<ContactUsPg />
             }
         ]
     }
