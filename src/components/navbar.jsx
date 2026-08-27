@@ -1,12 +1,15 @@
 import React, { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import Btn from "../shared/components/button";
 import Toggle from "../shared/components/toogler";
 import AppIcon from "../../src/shared/components/AppIcon";
-
+// import contact from '../pages/contactUS'
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
-
+    const navigate = useNavigate();
+        const handleSignUpClick  = () => {
+            navigate('/signup');
+        }
     return (
         <header className="w-full border-b border-[#d9e2dd] bg-white">
             <div className="mx-auto flex h-[67px] max-w-[1200px] items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -90,9 +93,9 @@ const Navbar = () => {
                         </button>
 
                         <Btn
-                            text="Free Demo"
+                            text="Sign Up"
                             className="navbar-btn-style"
-                            onClick={to = "/signup"}
+                            onMyClick={handleSignUpClick}
                         />
                     </div>
 

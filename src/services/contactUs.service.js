@@ -11,8 +11,7 @@ export default async function contactUsForm(payload) {
         });
         return await response.json();
     } catch(error) {
-        // console.log("shayan")
-        // console.log(Error);
+        
         console.error('Failed to submit contact form:', error);
         return;
     }

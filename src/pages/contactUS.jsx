@@ -5,7 +5,7 @@ import submitContactUsForm from '../services/contactUs.service.js'
 import validator from '../utils/responseStatuses.js'
 const Contact = () => {
     const formFields = { name: '', email: '', message: '' };
-    const [Form, setForm] = useState(formFields);
+    const [Form, setForm] = useState(formFields); 
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -18,12 +18,12 @@ const Contact = () => {
         console.log("mei hu res:", res);
         console.log("mei hu response:", res.status);
         console.log(res.errorStatus);
-        if (res.errorStatus == true) {
-            return validator(res.status, toast.error);
-        }
-
+        // if (res.errorStatus == true) {
+            validator(res.status, toast.error);
+        // }
         toast.success("form submitted successfully");
     };
+
 
     const handleChange = (field, value) => {
         setForm((prev) => ({ ...prev, [field]: value }));
