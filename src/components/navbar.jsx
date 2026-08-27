@@ -29,28 +29,49 @@ const Navbar = () => {
                 <nav className="hidden md:block">
                     <ul className="flex items-center justify-center gap-2 lg:gap-8">
                         <li>
-                            <NavLink className="link-style">
+                            <NavLink
+                                to="/features"
+                                className={({ isActive }) =>
+                                    `link-style ${isActive ? "block rounded-md bg-[#E8F3ED] px-3 py-2 font-semibold text-[#06231A]" : "text-[#5F6B65]"}`
+                                }
+                                onClick={() => setIsOpen(false)}
+                            >
                                 Features
                             </NavLink>
                         </li>
 
                         <li>
-                            <NavLink className="link-style">
+                            <NavLink
+                                to="/features"
+                                className={({ isActive }) =>
+                                    `link-style ${isActive ? "block rounded-md bg-[#E8F3ED] px-3 py-2 font-semibold text-[#06231A]" : "text-[#5F6B65]"}`
+                                }
+                                onClick={() => setIsOpen(false)}
+                            >
                                 Profit & Loss
                             </NavLink>
                         </li>
 
                         <li>
-                            <NavLink className="link-style">
+                            <NavLink
+                                to="/pricing"
+                                className={({ isActive }) =>
+                                    `link-style ${isActive ? "block rounded-md bg-[#E8F3ED] px-3 py-2 font-semibold text-[#06231A]" : "text-[#5F6B65]"}`
+                                }
+                                onClick={() => setIsOpen(false)}
+                            >
                                 Pricing
                             </NavLink>
                         </li>
 
                         <li>
                             <NavLink
-                            to="/contact" 
-                            
-                            className="link-style">
+                                to="/contact"
+                                className={({ isActive }) =>
+                                    `link-style ${isActive ? "block rounded-md bg-[#E8F3ED] px-3 py-2 font-semibold text-[#06231A]" : "text-[#5F6B65]"}`
+                                }
+                                onClick={() => setIsOpen(false)}
+                            >
                                 Contact
                             </NavLink>
                         </li>
@@ -71,6 +92,7 @@ const Navbar = () => {
                         <Btn
                             text="Free Demo"
                             className="navbar-btn-style"
+                            onClick={to = "/signup"}
                         />
                     </div>
 

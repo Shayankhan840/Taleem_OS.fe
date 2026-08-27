@@ -1,19 +1,32 @@
 
 import React, { useState } from "react";
-import { ToastContainer  } from 'react-toastify'
-
+import { toast } from 'react-toastify'
 import submitContactUsForm from '../services/contactUs.service.js'
+import validator from '../utils/responseStatuses.js'
 const Contact = () => {
-
-    const [name, setName] = useState("");
-    const [email, setEmail] = useState("");
-    const [message, setMessage] = useState("");
+    const formFields = { name: '', email: '', message: '' };
+    const [Form, setForm] = useState(formFields);
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        const formData = { name, email, message };
+        const formData = {
+            name: Form.name,
+            email: Form.email,
+            message: Form.message,
+        };
         const res = await submitContactUsForm(formData);
-        console.log(res);
+        console.log("mei hu res:", res);
+        console.log("mei hu response:", res.status);
+        console.log(res.errorStatus);
+        if (res.errorStatus == true) {
+            return validator(res.status, toast.error);
+        }
+
+        toast.success("form submitted successfully");
+    };
+
+    const handleChange = (field, value) => {
+        setForm((prev) => ({ ...prev, [field]: value }));
     };
 
     return (
@@ -52,8 +65,8 @@ const Contact = () => {
                                 <input
                                     id="name"
                                     type="text"
-                                    value={name}
-                                    onChange={(e) => setName(e.target.value)}
+                                    value={Form.name}
+                                    onChange={(e) => handleChange('name', e.target.value)}
                                     placeholder="Your full name"
                                     className="mt-2 block w-full rounded-2xl border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-200"
                                 />
@@ -66,8 +79,8 @@ const Contact = () => {
                                 <input
                                     id="email"
                                     type="email"
-                                    value={email}
-                                    onChange={(e) => setEmail(e.target.value)}
+                                    value={Form.email}
+                                    onChange={(e) => handleChange('email', e.target.value)}
                                     placeholder="you@example.com"
                                     className="mt-2 block w-full rounded-2xl border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-200"
                                 />
@@ -82,8 +95,8 @@ const Contact = () => {
                                 <textarea
                                     id="message"
                                     rows="5"
-                                    value={message}
-                                    onChange={(e) => setMessage(e.target.value)}
+                                    value={Form.message}
+                                    onChange={(e) => handleChange('message', e.target.value)}
                                     placeholder="Tell us more about your problem"
                                     className="mt-2 block w-full rounded-2xl border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-200"
                                 />

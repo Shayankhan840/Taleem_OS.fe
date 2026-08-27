@@ -1,10 +1,12 @@
 
 import react from 'react';
 import Routes from './routes/app.routes.jsx';
+import { ToastContainer } from "react-toastify";
 function App() {
   return (
     <>
       <Routes />
+      <ToastContainer />
     </>
   )
 }
