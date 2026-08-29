@@ -1,28 +1,33 @@
 import { useState } from "react";
-
+import { verifier } from '../services/auth.service.js'
+import { toast } from 'react-toastify'
+import { useNavigate } from "react-router-dom";
+import responseValidator from '../utils/responseStatuses.js';
 export default function CodeVerification() {
   const [code, setCode] = useState("");
   const [error, setError] = useState("");
 
+  const navigate = useNavigate();
+
   const handleChange = (event) => {
     const digitsOnly = event.target.value.replace(/\D/g, "").slice(0, 8);
     setCode(digitsOnly);
-
-    if (error) {
-      setError("");
-    }
   };
 
-  const handleSubmit = (event) => {
-    event.preventDefault();
 
+
+  const handleSubmit = async (event) => {
+    event.preventDefault();
     if (code.length !== 8) {
       setError("Please enter the full 8-digit code.");
       return;
     }
+    const res = await verifier({ code: code });
 
-    setError("");
-    alert(`Code submitted: ${code}`);
+    responseValidator(res.status, toast.error);
+
+    toast.success(`Code submitted: ${code}`);
+    if (res.status == 200) navigate('/');
   };
 
   return (
@@ -55,9 +60,8 @@ export default function CodeVerification() {
             onChange={handleChange}
             maxLength={8}
             placeholder="12345678"
-            className={`w-full box-border rounded-xl border bg-[#f9fbff] px-3.5 py-4 text-center text-[22px] tracking-[6px] text-[#1d1f2b] outline-none placeholder:text-slate-400 ${
-              error ? "border-[#e53935]" : "border-[#dfe6f4]"
-            }`}
+            className={`w-full box-border rounded-xl border bg-[#f9fbff] px-3.5 py-4 text-center text-[22px] tracking-[6px] text-[#1d1f2b] outline-none placeholder:text-slate-400 ${error ? "border-[#e53935]" : "border-[#dfe6f4]"
+              }`}
           />
 
           {error && <p className="mt-3 text-[13px] text-[#d93025]">{error}</p>}

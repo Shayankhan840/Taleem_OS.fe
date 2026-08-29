@@ -9,8 +9,8 @@ import AuthNavbar from '../authComponents/authNavbar'
 import Text from '../components/text.jsx';
 import MainPage from '../public-Page/main-page';
 import ContactUsPg from '../pages/contactUS';
-import SignUpPg from '../pages/signUp'
-import CodeVerificationPg from '../pages/codeVerification'
+import SignUpPg from '../authPages/signUp'
+import CodeVerificationPg from '../authPages/codeVerification'
 
 const HomeLayout = () => {
     return (

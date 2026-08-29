@@ -7,9 +7,9 @@ import AppIcon from "../../src/shared/components/AppIcon";
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
     const navigate = useNavigate();
-        const handleSignUpClick  = () => {
-            navigate('/signup');
-        }
+    const handleSignUpClick = () => {
+        navigate('/signup');
+    }
     return (
         <header className="w-full border-b border-[#d9e2dd] bg-white">
             <div className="mx-auto flex h-[67px] max-w-[1200px] items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -196,6 +196,7 @@ const Navbar = () => {
                         <Btn
                             text="Free Demo"
                             className="mobile-dashboard-btn"
+                            onMyClick={handleSignUpClick}
                         />
 
                     </ul>
