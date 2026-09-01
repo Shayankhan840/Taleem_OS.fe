@@ -1,11 +1,13 @@
 
 import react from 'react';
 import Routes from './routes/app.routes.jsx';
+// import AuthRoutes from './routes/authenticaiton.routes'
 import { ToastContainer } from "react-toastify";
 function App() {
   return (
     <>
       <Routes />
+      {/* <AuthRoutes /> */}
       <ToastContainer />
     </>
   )

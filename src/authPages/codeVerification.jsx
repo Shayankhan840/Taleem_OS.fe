@@ -10,7 +10,7 @@ export default function CodeVerification() {
   const navigate = useNavigate();
 
   const handleChange = (event) => {
-    const digitsOnly = event.target.value.replace(/\D/g, "").slice(0, 8);
+    const digitsOnly = event.target.value
     setCode(digitsOnly);
   };
 
@@ -23,11 +23,15 @@ export default function CodeVerification() {
       return;
     }
     const res = await verifier({ code: code });
+    console.log(res);
+    console.log("mei hu status", res.status);
+    responseValidator(res.status, toast.error, res.msg);
 
-    responseValidator(res.status, toast.error);
+    if (res.status == 200) {
+      toast.success(`authenticate successfully`);
+      navigate('/');
+    }
 
-    toast.success(`Code submitted: ${code}`);
-    if (res.status == 200) navigate('/');
   };
 
   return (

@@ -1,10 +1,10 @@
 
-const resStatus = (code, toast) => {
+const resStatus = (code, toast, errMsg) => {
     if (code == 409) {
         toast("use already existed")
     }
     else if (code == 400) {
-        toast("All fields are required")
+        toast(errMsg)
     }
     else if (code == 429) {
         toast("This is on cooldown period")

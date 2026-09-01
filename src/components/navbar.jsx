@@ -8,7 +8,7 @@ const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
     const navigate = useNavigate();
     const handleSignUpClick = () => {
-        navigate('/signup');
+        navigate('/auth');
     }
     return (
         <header className="w-full border-b border-[#d9e2dd] bg-white">

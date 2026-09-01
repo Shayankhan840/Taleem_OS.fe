@@ -9,7 +9,7 @@ import AuthNavbar from '../authComponents/authNavbar'
 import Text from '../components/text.jsx';
 import MainPage from '../public-Page/main-page';
 import ContactUsPg from '../pages/contactUS';
-import SignUpPg from '../authPages/signUp'
+import AuthenticaitonPg from '../authPages/authentication'
 import CodeVerificationPg from '../authPages/codeVerification'
 
 const HomeLayout = () => {
@@ -49,8 +49,8 @@ const router = createBrowserRouter([
         element: <AuthentcationLayout />,
         children: [
             {
-                path: '/signup',
-                element: <SignUpPg />
+                path: '/auth',
+                element: <AuthenticaitonPg />
             },
             {
                 path: '/code',
