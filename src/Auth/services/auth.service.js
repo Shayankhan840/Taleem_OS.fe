@@ -1,4 +1,4 @@
-import env from '../env/url';
+import env from '../../env/url';
 
 export async function signupForm(payload) {
     try {

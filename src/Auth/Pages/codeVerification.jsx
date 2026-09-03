@@ -1,14 +1,17 @@
 import { useState } from "react";
 import { verifier } from '../services/auth.service.js'
 import { toast } from 'react-toastify'
-import { useNavigate } from "react-router-dom";
-import responseValidator from '../utils/responseStatuses.js';
+import { useNavigate, useLocation } from "react-router-dom";
+import responseValidator from '../../utils/responseStatuses.js';
+import Timer from '../Components/oneMinuteTimer';
 export default function CodeVerification() {
   const [code, setCode] = useState("");
+  // const [email, setEmail] = useState("");
   const [error, setError] = useState("");
 
   const navigate = useNavigate();
-
+  const { state } = useLocation()
+  const userEmail = state?.email;
   const handleChange = (event) => {
     const digitsOnly = event.target.value
     setCode(digitsOnly);
@@ -22,7 +25,7 @@ export default function CodeVerification() {
       setError("Please enter the full 8-digit code.");
       return;
     }
-    const res = await verifier({ code: code });
+    const res = await verifier({ email: userEmail, code: code });
     console.log(res);
     console.log("mei hu status", res.status);
     responseValidator(res.status, toast.error, res.msg);
@@ -76,6 +79,9 @@ export default function CodeVerification() {
           >
             Verify Code
           </button>
+          <div className="mt-4 flex items-center justify-center rounded-xl border border-[#e3eaf9] bg-[#f6f9ff] px-3 py-2 text-sm font-medium text-[#51607a] shadow-sm">
+            <Timer />
+          </div>
         </form>
       </div>
     </div>
