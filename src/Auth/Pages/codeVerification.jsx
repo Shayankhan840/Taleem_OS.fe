@@ -3,7 +3,7 @@ import { verifier } from '../services/auth.service.js'
 import { toast } from 'react-toastify'
 import { useNavigate, useLocation } from "react-router-dom";
 import responseValidator from '../../utils/responseStatuses.js';
-import Timer from '../Components/oneMinuteTimer';
+// import Timer from '../Components/oneMinuteTimer';
 export default function CodeVerification() {
   const [code, setCode] = useState("");
   // const [email, setEmail] = useState("");

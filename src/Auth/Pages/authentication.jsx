@@ -19,12 +19,16 @@ const signUp = () => {
             const res = await signupForm({ email });
             console.log("verification code:", res.code || 'error');
             validator(res.status, toast.error, res.msg);
-            if (res.status == 201) navigate('/code', { state: { email: email}});
+            if (res.status == 201) navigate('/code', { state: { email: email } });
 
         } else {
             const res = await signInForm({ email });
             validator(res.status, toast.error, res.msg);
+            if (res.status == 401) {
+                return toast.error("user not found");
+            }
             toast.success("successfully logged in");
+            if (res.status == 200) navigate('/code', { state: { email: email } });
         }
     };
     return (
