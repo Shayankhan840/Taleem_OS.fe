@@ -80,7 +80,7 @@ export default function CodeVerification() {
             Verify Code
           </button>
           <div className="mt-4 flex items-center justify-center rounded-xl border border-[#e3eaf9] bg-[#f6f9ff] px-3 py-2 text-sm font-medium text-[#51607a] shadow-sm">
-            <Timer />
+           
           </div>
         </form>
       </div>
