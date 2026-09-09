@@ -1,10 +1,10 @@
 
-// components imporst
+// components import
 import { Outlet } from 'react-router-dom';
 
-import AuthNavbar from '../Components/Navbar'
-import Authentication from '../Pages/authentication'
-import CodeVerificationPg from '../Pages/codeVerification'
+import AuthNavbar from '../components/navbar'
+import Authentication from '../pages/signing'
+import CodeVerificationPg from '../pages/codeVerification'
 
 
 const AuthentcationLayout = () => {
@@ -18,16 +18,17 @@ const AuthentcationLayout = () => {
 
 const AuthRoutes =
 {
-    // path: '/auth'
     element: <AuthentcationLayout />,
     children: [
-        // {
-        //     index: true, 
-        //     element: <Authentication /> 
-        // },
+
         {
-            // path: 'signin',
-            path: '/auth',
+            
+            path: '/sign-up',
+            element: <Authentication />
+        },
+        {
+            
+            path: '/sign-in',
             element: <Authentication />
         },
         {

@@ -1,22 +1,23 @@
 
 import { useState } from "react";
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { toast } from 'react-toastify';
-import validator from '../../utils/responseStatuses.js';
-import { signupForm, signInForm } from '../services/auth.service.js';
+import validator from '../../shared/utils/responseStatuses.js';
+import { signUpForm, signInForm } from '../services/auth.service.js';
 
 const signUp = () => {
     const navigate = useNavigate();
+    const location = useLocation();
+
     const [email, setEmail] = useState("");
-    // const [name, setName] = useState("");
-    // const [password, setPassword] = useState("");
-    const [isSignUp, setIsSignUp] = useState(true);
-    // const [message, setMessage] = useState("");
+  
+    const isSignUp = location.pathname === '/sign-up';
+
 
     const handleSubmit = async (e) => {
         e.preventDefault();
         if (isSignUp) {
-            const res = await signupForm({ email });
+            const res = await signUpForm({ email });
             console.log("verification code:", res.code || 'error');
             validator(res.status, toast.error, res.msg);
             if (res.status == 201) navigate('/code', { state: { email: email } });
@@ -27,7 +28,7 @@ const signUp = () => {
             if (res.status == 401) {
                 return toast.error("user not found");
             }
-            toast.success("successfully logged in");
+            // toast.success("successfully logged in");
             if (res.status == 200) navigate('/code', { state: { email: email } });
         }
     };
@@ -39,14 +40,14 @@ const signUp = () => {
                     <div className="mx-auto mb-8 flex max-w-md justify-center rounded-2xl bg-slate-100 p-1">
                         <button
                             type="button"
-                            onClick={() => setIsSignUp(true)}
+                            onClick={() => navigate('/sign-up')}
                             className={`flex-1 rounded-xl px-4 py-2 text-sm font-semibold transition-all duration-300 ${isSignUp ? "bg-white text-green-900 shadow-sm" : "text-slate-500"}`}
                         >
                             Sign Up
                         </button>
                         <button
                             type="button"
-                            onClick={() => setIsSignUp(false)}
+                            onClick={() => navigate('/sign-in')}
                             className={`flex-1 rounded-xl px-4 py-2 text-sm font-semibold transition-all duration-300 ${!isSignUp ? "bg-white text-green-900 shadow-sm" : "text-slate-500"}`}
                         >
                             Sign In
@@ -66,7 +67,6 @@ const signUp = () => {
                         </div>
                         <button
                             type="submit"
-                            // onClick={}
                             className="w-full rounded-2xl bg-green-900 px-5 py-3 text-white text-sm font-semibold transition hover:bg-green-700"
                         >
                             {isSignUp ? "Sign Up" : "Sign In"}

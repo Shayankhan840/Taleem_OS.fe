@@ -1,4 +1,4 @@
-import env from '../env/url';
+import env from '../../shared/env/url.js';
 
 export default async function getPricingCardDetails() {
     try {

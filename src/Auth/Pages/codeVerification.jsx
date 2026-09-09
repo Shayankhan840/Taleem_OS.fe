@@ -1,21 +1,45 @@
-import { useState } from "react";
-import { verifier } from '../services/auth.service.js'
+import { useEffect, useState } from "react";
+import { verifier, newCode } from '../services/auth.service.js'
 import { toast } from 'react-toastify'
 import { useNavigate, useLocation } from "react-router-dom";
-import responseValidator from '../../utils/responseStatuses.js';
+import responseValidator from '../../shared/utils/responseStatuses.js';
 // import Timer from '../Components/oneMinuteTimer';
 export default function CodeVerification() {
   const [code, setCode] = useState("");
   // const [email, setEmail] = useState("");
+  const [status, setStatus] = useState(false);
   const [error, setError] = useState("");
+  const [cooldown, setCooldown] = useState(0);
 
   const navigate = useNavigate();
   const { state } = useLocation()
   const userEmail = state?.email;
+
+  useEffect(() => {
+    if (cooldown === 0) return;
+    const timer = setInterval(() => {
+      setCooldown((remaining) => Math.max(remaining - 1, 0));
+    }, 1000);
+    return () => clearInterval(timer);
+  }, [cooldown]);
+
   const handleChange = (event) => {
     const digitsOnly = event.target.value
     setCode(digitsOnly);
   };
+
+  const handleCodeResend = async (event) => {
+    event.preventDefault();
+    if (cooldown > 0) return;
+
+    const res = await newCode({ email: userEmail});
+    responseValidator(res.status, toast.error, res.msg);
+    if (res.status === 200) {
+      toast.success("A new code has been sent.");
+      setCooldown(10);
+    }
+  };
+
 
 
 
@@ -28,7 +52,13 @@ export default function CodeVerification() {
     const res = await verifier({ email: userEmail, code: code });
     console.log(res);
     console.log("mei hu status", res.status);
+    if (res.status == 429) {
+      setStatus(true);
+      setCooldown(60);
+      set      
+    }
     responseValidator(res.status, toast.error, res.msg);
+
 
     if (res.status == 200) {
       toast.success(`authenticate successfully`);
@@ -79,9 +109,16 @@ export default function CodeVerification() {
           >
             Verify Code
           </button>
-          <div className="mt-4 flex items-center justify-center rounded-xl border border-[#e3eaf9] bg-[#f6f9ff] px-3 py-2 text-sm font-medium text-[#51607a] shadow-sm">
-           
-          </div>
+          {status && (<div className="mt-4 flex items-center justify-center rounded-xl border border-[#e3eaf9] bg-[#f6f9ff] px-3 py-2 text-sm font-medium text-[#51607a] shadow-sm">
+            <button
+              type="button"
+              onClick={handleCodeResend}
+              disabled={cooldown > 0}
+              className="disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              {cooldown > 0 ? `Resend code in ${cooldown}s` : "Resend code"}
+            </button>
+          </div>)}
         </form>
       </div>
     </div>

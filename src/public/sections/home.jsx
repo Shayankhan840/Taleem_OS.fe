@@ -1,8 +1,8 @@
 import React from "react";
 import Button from "../../shared/components/button";
-import FincanceDetailsloader from '../../components/loaders/financeDetailsLoader.jsx'
+import FincanceDetailsloader from '../components/loaders/financeDetailsLoader.jsx'
 import { useState, useEffect } from 'react';
-import getfinanceContainerDetails from '../../services/finaceContainer.service.js'
+import getfinanceContainerDetails from '../services/finaceContainer.service.js'
 const Home = () => {
   const [isLoading, setisLoading] = useState(true);
   const [Card, setCard] = useState(null);

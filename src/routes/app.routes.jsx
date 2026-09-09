@@ -1,69 +1,20 @@
-// import {
-//     createBrowserRouter,
-//     RouterProvider,
-//     Outlet
-// } from "react-router-dom";
-// // components import 
+import {
+    createBrowserRouter,
+    RouterProvider,
+} from "react-router-dom";
 
-import { Outlet } from 'react-router-dom';
+import appRoutes from '../public/routes/public.routes.jsx';
+import authRoutes from '../auth/routes/auth.routes.jsx';
 
-import Navbar from '../components/navbar.jsx'
-// import AuthNavbar from '../Auth/Components/Navbar.jsx'
-import Text from '../components/text.jsx';
-import MainPage from '../public-Page/main-page';
-import ContactUsPg from '../pages/contactUS';
-// import AuthenticaitonPg from '../Auth/authPages/authentication.js'
-// import CodeVerificationPg from '../Auth/authPages/codeVerification.js'
+const routes =[
+    authRoutes,
+    appRoutes
+]
 
-const HomeLayout = () => {
-    return (
-        <>
-            <Text />
-            <Navbar />
-            <Outlet />
-        </>
-    )
-}
+const router = createBrowserRouter(routes);
 
-// const AuthentcationLayout = () => {
-//     return (
-//         <>
-//             <AuthNavbar />
-//             <Outlet />
-//         </>
-//     )
-// }
+const AppRoutes = () => {
+    return <RouterProvider router={router} />;
+};
 
-const appRoutes = {
-    element: <HomeLayout />,
-    children: [
-        {
-            path: '/',
-            element: <MainPage />
-        },
-        {
-            path: "/contact",
-            element: <ContactUsPg />
-        },
-
-    ],
-
-}
-//     {
-//         element: <AuthentcationLayout />,
-//         children: [
-//             {
-//                 path: '/auth',
-//                 element: <AuthenticaitonPg />
-//             },
-//             {
-//                 path: '/code',
-//                 element: <CodeVerificationPg />
-//             }
-//         ]
-//     }
-
-
-
-
-export default appRoutes;
+export default AppRoutes; 

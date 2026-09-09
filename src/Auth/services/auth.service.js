@@ -1,6 +1,7 @@
-import env from '../../env/url';
+import env from '../../shared/env/url.js';
 
-export async function signupForm(payload) {
+
+export async function signUpForm(payload) {
     try {
         const response = await fetch(`${env.Base_URL}signup`, {
             method: 'POST',
@@ -48,6 +49,23 @@ export async function verifier(payload) {
         return await response.json();
     } catch (error) {
 
+        console.error('Failed to submit contact form:', error);
+        return;
+    }
+}
+
+
+export async function newCode(payload) {
+    try {
+        const response = await fetch(`${env.Base_URL}newCode`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(payload),
+        });
+        return await response.json();
+    } catch (error) {
         console.error('Failed to submit contact form:', error);
         return;
     }

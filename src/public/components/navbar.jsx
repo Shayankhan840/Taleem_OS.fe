@@ -1,14 +1,14 @@
 import React, { useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
-import Btn from "../shared/components/button";
-import Toggle from "../shared/components/toogler";
-import AppIcon from "../../src/shared/components/AppIcon";
+import Btn from "../../shared/components/button";
+import Toggle from "../../shared/components/toogler";
+import AppIcon from "../../shared/components/AppIcon";
 // import contact from '../pages/contactUS'
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
     const navigate = useNavigate();
     const handleSignUpClick = () => {
-        navigate('/auth');
+        navigate('/sign-up');
     }
     return (
         <header className="w-full border-b border-[#d9e2dd] bg-white">

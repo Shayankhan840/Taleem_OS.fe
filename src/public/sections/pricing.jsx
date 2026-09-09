@@ -1,7 +1,7 @@
 import React from "react";
-import PricingCardLayout from "../../components/cards/pricing-section-card.jsx";
-import getPricingCardDetails from "../../services/pricing.service.js"
-import PricingCardLoader from '../../components/loaders/pricingCardLoader.jsx'
+import PricingCardLayout from "../components/cards/pricing-section-card.jsx";
+import getPricingCardDetails from "../services/pricing.service.js"
+import PricingCardLoader from '../components/loaders/pricingCardLoader.jsx'
 import { useEffect, useState } from "react" 
 
 

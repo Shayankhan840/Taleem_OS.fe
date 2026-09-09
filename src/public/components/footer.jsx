@@ -1,6 +1,6 @@
 import React from "react";
-import Appicon from "../shared/components/AppIcon";
-import Toggler from "../shared/components/toogler";
+import Appicon from "../../shared/components/AppIcon";
+import Toggler from "../../shared/components/toogler";
 
 const Footer = () => {
   return (
