@@ -4,15 +4,22 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import validator from '../../shared/utils/responseStatuses.js';
 import { signUpForm, signInForm } from '../services/auth.service.js';
+import { mailer } from '../services/mail.service.js'
 
 const signUp = () => {
     const navigate = useNavigate();
     const location = useLocation();
 
     const [email, setEmail] = useState("");
-  
+
     const isSignUp = location.pathname === '/sign-up';
 
+    // const mailRes = {
+    //     email,
+    //     message: "thank you for using our app, this is your code. Please do not share it with anyone.",
+    //     subject: "For verification purpose",
+    //     code: ""
+    // };
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -20,6 +27,16 @@ const signUp = () => {
             const res = await signUpForm({ email });
             console.log("verification code:", res.code || 'error');
             validator(res.status, toast.error, res.msg);
+
+            // const mailPayload = {
+            //     email: mailRes.email,
+            //     message: mailRes.message,
+            //     subject: mailRes.subject,
+            //     code: res.code
+            // };
+
+            // const mail = await mailer(mailPayload);
+            toast.success("code sent to you email");
             if (res.status == 201) navigate('/code', { state: { email: email } });
 
         } else {
@@ -28,7 +45,16 @@ const signUp = () => {
             if (res.status == 401) {
                 return toast.error("user not found");
             }
-            // toast.success("successfully logged in");
+
+            // const mailPayload = {
+            //     email: mailRes.email,
+            //     message: mailRes.message,
+            //     subject: mailRes.subject,
+            //     code: res.code
+            // };
+
+            // const mail = await mailer(mailPayload);
+            toast.success("code sent to you email");
             if (res.status == 200) navigate('/code', { state: { email: email } });
         }
     };

@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import { verifier, newCode } from '../services/auth.service.js'
+
+
 import { toast } from 'react-toastify'
 import { useNavigate, useLocation } from "react-router-dom";
 import responseValidator from '../../shared/utils/responseStatuses.js';
@@ -55,8 +57,8 @@ export default function CodeVerification() {
     if (res.status == 429) {
       setStatus(true);
       setCooldown(60);
-      set      
     }
+          
     responseValidator(res.status, toast.error, res.msg);
 
 
