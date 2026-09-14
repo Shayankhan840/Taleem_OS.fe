@@ -4,7 +4,7 @@ import { verifier, newCode } from '../services/auth.service.js'
 
 import { toast } from 'react-toastify'
 import { useNavigate, useLocation } from "react-router-dom";
-import responseValidator from '../../shared/utils/responseStatuses.js';
+import responseValidator from '../../../shared/utils/responseStatuses.js';
 // import Timer from '../Components/oneMinuteTimer';
 export default function CodeVerification() {
   const [code, setCode] = useState("");
@@ -38,7 +38,7 @@ export default function CodeVerification() {
     responseValidator(res.status, toast.error, res.msg);
     if (res.status === 200) {
       toast.success("A new code has been sent.");
-      setCooldown(10);
+      setCooldown(60);
     }
   };
 
@@ -56,7 +56,7 @@ export default function CodeVerification() {
     console.log("mei hu status", res.status);
     if (res.status == 429) {
       setStatus(true);
-      setCooldown(60);
+      setCooldown(10);
     }
           
     responseValidator(res.status, toast.error, res.msg);

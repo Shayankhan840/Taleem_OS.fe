@@ -3,12 +3,12 @@ import {
     RouterProvider,
 } from "react-router-dom";
 
-import appRoutes from '../public/routes/public.routes.jsx';
-import authRoutes from '../auth/routes/auth.routes.jsx';
+import publicRoutes from '../modules/public/routes/public.routes.js';
+import authRoutes from '../modules/auth/routes/auth.routes.js';
 
 const routes =[
     authRoutes,
-    appRoutes
+    publicRoutes
 ]
 
 const router = createBrowserRouter(routes);

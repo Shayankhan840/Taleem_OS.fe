@@ -1,9 +1,9 @@
-import env from '../../shared/env/url.js';
+import env from '../../../shared/env/url.js';
 
 
 export async function signUpForm(payload) {
     try {
-        const response = await fetch(`${env.Base_URL}signup`, {
+        const response = await fetch(`${env.Base_URL}users/sign-up`, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -20,7 +20,7 @@ export async function signUpForm(payload) {
 
 export async function signInForm(payload) {
     try {
-        const response = await fetch(`${env.Base_URL}signin`, {
+        const response = await fetch(`${env.Base_URL}auth/sign-in`, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -39,7 +39,7 @@ export async function signInForm(payload) {
 
 export async function verifier(payload) {
     try {
-        const response = await fetch(`${env.Base_URL}code`, {
+        const response = await fetch(`${env.Base_URL}auth/code`, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -57,7 +57,7 @@ export async function verifier(payload) {
 
 export async function newCode(payload) {
     try {
-        const response = await fetch(`${env.Base_URL}newCode`, {
+        const response = await fetch(`${env.Base_URL}auth/new-code`, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',

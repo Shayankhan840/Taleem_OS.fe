@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { useNavigate, useLocation } from 'react-router-dom';
 import { toast } from 'react-toastify';
-import validator from '../../shared/utils/responseStatuses.js';
+import validator from '../../../shared/utils/responseStatuses.js';
 import { signUpForm, signInForm } from '../services/auth.service.js';
 import { mailer } from '../services/mail.service.js'
 
@@ -36,9 +36,10 @@ const signUp = () => {
             // };
 
             // const mail = await mailer(mailPayload);
-            toast.success("code sent to you email");
-            if (res.status == 201) navigate('/code', { state: { email: email } });
-
+            if (res.status == 201) {
+                toast.success("code sent to you email");
+                navigate('/code', { state: { email: email } });
+            }
         } else {
             const res = await signInForm({ email });
             validator(res.status, toast.error, res.msg);
@@ -54,8 +55,11 @@ const signUp = () => {
             // };
 
             // const mail = await mailer(mailPayload);
-            toast.success("code sent to you email");
-            if (res.status == 200) navigate('/code', { state: { email: email } });
+            if (res.status == 200) {
+                toast.success("code sent to you email");
+                navigate('/code', { state: { email: email } });
+            }
+
         }
     };
     return (

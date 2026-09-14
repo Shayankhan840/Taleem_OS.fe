@@ -1,8 +1,8 @@
-import env from '../../shared/env/url.js';
+import env from '../../../shared/env/url.js';
 
 export default async function getPricingCardDetails() {
     try {
-        const response = await fetch(`${env.Base_URL}plan`, {
+        const response = await fetch(`${env.Base_URL}public/plan`, {
             method: "GET",  
             headers: {
                 "Content-Type": "application/json"
