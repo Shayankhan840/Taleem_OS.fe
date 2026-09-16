@@ -1,6 +1,6 @@
 import React from "react";
-import Appicon from "../../shared/components/AppIcon";
-import Toggler from "../../shared/components/toogler";
+import AppIcon from "../../../shared/components/AppIcon";
+import Toggler from "../../../shared/components/toogler";
 
 const Footer = () => {
   return (
@@ -16,7 +16,7 @@ const Footer = () => {
 
             <div className="flex items-center gap-2">
 
-              <Appicon className="footer-icon-style" />
+              <AppIcon className="footer-icon-style" />
 
               <h2 className="text-white font-bold text-lg">
                 TaleemOS

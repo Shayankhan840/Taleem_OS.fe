@@ -64,7 +64,7 @@ export default function CodeVerification() {
 
     if (res.status == 200) {
       toast.success(`authenticate successfully`);
-      navigate('/');
+      navigate('/home');
     }
 
   };

@@ -1,6 +1,6 @@
 import React from 'react'
 // import Heading from './sections/heading'
-import Button from '../../shared/components/button'
+import Button from '../../../shared/components/button'
 const contact = () => {
 
     const cubicBg = "repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.043) 0px, rgba(255, 255, 255, 0.043) 1px, transparent 1px, transparent 22px), repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.043) 0px, rgba(255, 255, 255, 0.043) 1px, transparent 1px, transparent 22px) rgb(2, 59, 37)"

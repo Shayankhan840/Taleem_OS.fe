@@ -1,6 +1,6 @@
 
-import Toggle from "../../shared/components/toogler";
-import AppIcon from "../../shared/components/AppIcon";
+import Toggle from "../../../shared/components/toogler";
+import AppIcon from "../../../shared/components/AppIcon";
 
 const authNavbar = () => {
     return (

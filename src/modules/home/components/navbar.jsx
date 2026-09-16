@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
-import Btn from "../../shared/components/button";
-import Toggle from "../../shared/components/toogler";
-import AppIcon from "../../shared/components/AppIcon";
+import Btn from "../../../shared/components/button";
+import Toggle from "../../../shared/components/toogler";
+import AppIcon from "../../../shared/components/AppIcon";
 // import contact from '../pages/contactUS'
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -33,13 +33,13 @@ const Navbar = () => {
                     <ul className="flex items-center justify-center gap-2 lg:gap-8">
                         <li>
                             <NavLink
-                                to="/features"
+                                to="/home/profile"
                                 className={({ isActive }) =>
                                     `link-style ${isActive ? "block rounded-md bg-[#E8F3ED] px-3 py-2 font-semibold text-[#06231A]" : "text-[#5F6B65]"}`
                                 }
                                 onClick={() => setIsOpen(false)}
                             >
-                                Features
+                                Proile
                             </NavLink>
                         </li>
 
@@ -88,12 +88,12 @@ const Navbar = () => {
 
                     {/* Desktop Buttons */}
                     <div className="hidden md:flex items-center gap-4">
-                        <button className="text-[16px] font-semibold text-[#06231A]">
+                        {/* <button className="text-[16px] font-semibold text-[#06231A]">
                             Login
-                        </button>
+                        </button> */}
 
                         <Btn
-                            text="Sign Up"
+                            text="Log Out"
                             className="navbar-btn-style"
                             onMyClick={handleSignUpClick}
                         />
@@ -156,7 +156,7 @@ const Navbar = () => {
                                 className="link-style"
                                 onClick={() => setIsOpen(false)}
                             >
-                                Features
+                                Profile
                             </NavLink>
                         </li>
 

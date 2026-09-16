@@ -1,4 +1,4 @@
-import env from '../../shared/env/url.js';
+import env from '../../../shared/env/url.js';
 
 export default async function contactUsForm(payload) {
     try {

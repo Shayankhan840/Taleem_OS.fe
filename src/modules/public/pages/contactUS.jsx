@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import { toast } from 'react-toastify'
 import submitContactUsForm from '../services/contactUs.service.js'
-import validator from '../../shared/utils/responseStatuses.js'
+import validator from '../../../shared/utils/responseStatuses.js'
 const Contact = () => {
     const formFields = { name: '', email: '', message: '' };
     const [Form, setForm] = useState(formFields);

@@ -16,7 +16,7 @@ const AuthentcationLayout = () => {
     )
 }
 
-const AuthRoutes =
+const authRoutes =
 {
     element: <AuthentcationLayout />,
     children: [
@@ -41,4 +41,4 @@ const AuthRoutes =
 
 
 
-export default AuthRoutes;
+export default authRoutes;

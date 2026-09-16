@@ -1,5 +1,5 @@
 import React from "react";
-import Button from "../../shared/components/button";
+import Button from "../../../shared/components/button";
 import FincanceDetailsloader from '../components/loaders/financeDetailsLoader.jsx'
 import { useState, useEffect } from 'react';
 import getfinanceContainerDetails from '../services/finaceContainer.service.js'
