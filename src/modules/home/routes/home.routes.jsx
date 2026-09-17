@@ -15,7 +15,6 @@ const homeRoutes = {
     path: '/home',
     element: <HomeLayout />,
     children: [
-        {
             // {
             //     path: '/home/profile',
             //     element: <ProfilePg />
