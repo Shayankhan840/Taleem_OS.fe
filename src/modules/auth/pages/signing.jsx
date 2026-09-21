@@ -4,6 +4,7 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import validator from '../../../shared/utils/responseStatuses.js';
 import { signUpForm, signInForm } from '../services/auth.service.js';
+import Loader from '../components/spinLoader.jsx';
 
 
 const signUp = () => {
@@ -12,25 +13,29 @@ const signUp = () => {
     const location = useLocation();
 
     const [email, setEmail] = useState("");
+    const [loader, setLoader] = useState(false);
 
     const isSignUp = location.pathname === '/sign-up';
+
 
     const handleSubmit = async (e) => {
         e.preventDefault();
         if (isSignUp) {
+            // setLoader(true);
             const res = await signUpForm({ email });
             console.log("verification code:", res.code || 'error');
+            
             validator(res.status, toast.error, res.msg);
-
-
-
+            console.log("3123123123 sign  up ka data", res.user);
+            // const user = res.user;
             if (res.status == 201) {
-
                 toast.success("code sent to you email");
+                setLoader(false);
                 navigate('/code', { state: { email: email } });
             }
         } else {
             const res = await signInForm({ email });
+            console.log("mei hu sign nin ka data", res);
             validator(res.status, toast.error, res.msg);
             if (res.status == 401) {
                 return toast.error("user not found");
@@ -39,12 +44,15 @@ const signUp = () => {
                 toast.success("code sent to you email");
                 navigate('/code', { state: { email: email } });
             }
+            console.log("fasdfasdfwefsdfadhasdfa sign in ka data", res.data);
+
 
         }
+
     };
     return (
         <div className="min-h-screen bg-slate-100 flex  justify-center px-4 py-10 ">
-            <div className="h-fit bg-white rounded-3xl overflow-hidden">
+            {loader ? <Loader /> : <div className="h-fit bg-white rounded-3xl overflow-hidden">
 
                 <div className="p-6 sm:p-12">
                     <div className="mx-auto mb-8 flex max-w-md justify-center rounded-2xl bg-slate-100 p-1">
@@ -90,7 +98,7 @@ const signUp = () => {
 
                     </form>
                 </div>
-            </div>
+            </div>}
         </div>
     );
 };
