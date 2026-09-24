@@ -45,13 +45,13 @@ const Navbar = () => {
 
                         <li>
                             <NavLink
-                                to="/features"
+                                to="/home/notes"
                                 className={({ isActive }) =>
                                     `link-style ${isActive ? "block rounded-md bg-[#E8F3ED] px-3 py-2 font-semibold text-[#06231A]" : "text-[#5F6B65]"}`
                                 }
                                 onClick={() => setIsOpen(false)}
                             >
-                                Profit & Loss
+                                Notes
                             </NavLink>
                         </li>
 

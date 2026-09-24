@@ -1,5 +1,14 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { updateUser } from '../services/profile.service.js';
+
+const getCurrentUserId = () => {
+    try {
+        const storedUser = JSON.parse(localStorage.getItem("user") || "{}");
+        return storedUser?.id || storedUser?._id || storedUser?.userId || "";
+    } catch (error) {
+        return "";
+    }
+};
 
 const countryOptions = [
     { name: "Pakistan", code: "PK", dialCode: "+92" },
@@ -24,10 +33,17 @@ const initialForm = {
     city: "",
 };
 
+const getCountryByName = (countryName) =>
+    countryOptions.find((item) => item.name === countryName) || null;
+
+const getCountryByDialCode = (dialCode) =>
+    countryOptions.find((item) => item.dialCode === dialCode) || null;
+
 const updateUserFunction = async (payload) => {
     try {
         const filteredPayload = {
             ...payload,
+            userId: payload.userId || getCurrentUserId(),
             fullName: payload.fullName?.trim() || "",
             city: payload.city?.trim() || "",
             phoneNumber: (payload.phoneNumber || "").replace(/\D/g, ""),
@@ -47,11 +63,21 @@ const UpdateProfilePage = () => {
         const { name, value } = event.target;
 
         if (name === "country") {
-            const selectedCountry = countryOptions.find((item) => item.name === value);
+            const selectedCountry = getCountryByName(value);
             setFormData((prev) => ({
                 ...prev,
                 country: value,
                 countryCode: selectedCountry ? selectedCountry.dialCode : prev.countryCode,
+            }));
+            return;
+        }
+
+        if (name === "countryCode") {
+            const selectedCountry = getCountryByDialCode(value);
+            setFormData((prev) => ({
+                ...prev,
+                countryCode: value,
+                country: selectedCountry ? selectedCountry.name : prev.country,
             }));
             return;
         }
@@ -67,6 +93,7 @@ const UpdateProfilePage = () => {
 
         const payload = {
             ...formData,
+            userId: getCurrentUserId(),
             fullName: formData.fullName.trim(),
             city: formData.city.trim(),
             phoneNumber: formData.phoneNumber.replace(/\D/g, ""),

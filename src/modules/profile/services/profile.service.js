@@ -1,6 +1,6 @@
 import env from '../../../shared/env/url.js';
 
-export async function updateUser(payload) {
+export async function updateUser(id,payload) {
     try {
         const response = await fetch(`${env.Base_URL}users/me/update`, {
             method: 'POST',

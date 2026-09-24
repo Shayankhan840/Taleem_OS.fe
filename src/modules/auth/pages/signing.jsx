@@ -15,6 +15,11 @@ const signUp = () => {
 
   const isSignUp = location.pathname === "/sign-up";
 
+  const saveUser = (user) => {
+    if (!user) return;
+    localStorage.setItem("user", JSON.stringify(user));
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (isSignUp) {
@@ -24,8 +29,9 @@ const signUp = () => {
 
       validator(res.status, toast.error, res.msg, setLoader);
       console.log("3123123123 sign  up ka data", res.user);
-    
+
       if (res.status == 201) {
+        saveUser(res.user ?? res.data?.user ?? null);
         toast.success("code sent to you email");
         setLoader(false);
         navigate("/code", { state: { email: email } });
@@ -38,6 +44,7 @@ const signUp = () => {
         return toast.error("user not found");
       }
       if (res.status == 200) {
+        saveUser(res.user ?? res.data?.user ?? null);
         toast.success("code sent to you email");
         navigate("/code", { state: { email: email } });
       }
